@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'DM Serif Display';font-weight:400;src:url('fonts/DMSerifDisplay-400.ttf');}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('fonts/Montserrat-400.ttf');}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('fonts/Montserrat-500.ttf');}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('fonts/Montserrat-600.ttf');}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('fonts/Montserrat-700.ttf');}
+:root{--gold:#C9A97A;--gold2:#D4B27C;--plum:#2E2226;--ink:#1E1518;--cream:#F7F1EA;--blush:#EBD3CF;--rose:#8A3B4B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--plum);font-family:'Montserrat',sans-serif;color:var(--ink)}
+#stage{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:
+ radial-gradient(900px 700px at 85% 8%,rgba(201,169,122,.22),transparent 60%),
+ radial-gradient(900px 800px at 0% 100%,rgba(138,59,75,.35),transparent 60%),var(--plum)}
+.abs{position:absolute}
+.serif{font-family:'DM Serif Display',serif;font-weight:400}
+
+/* header */
+#hdr{left:0;top:0;width:1080px;height:330px}
+#prog{left:90px;top:70px;width:900px;height:10px;display:flex;gap:10px}
+#prog i{flex:1;border-radius:6px;background:rgba(247,241,234,.18);position:relative;overflow:hidden}
+#prog i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--gold);border-radius:6px}
+#stepno{left:90px;top:118px;font-size:30px;letter-spacing:7px;font-weight:600;color:var(--gold)}
+#steptitle{left:90px;top:170px;width:900px;font-size:76px;line-height:1.05;color:var(--cream)}
+/* caption */
+#cap{left:90px;top:1700px;width:900px;height:170px;border-radius:30px;background:rgba(247,241,234,.97);display:flex;align-items:center;padding:0 44px;font-size:37px;line-height:1.3;font-weight:500;color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+#cap b{color:#9a7440;font-weight:700}
+
+/* phone */
+#phone{left:160px;top:340px;width:760px;height:1330px;border-radius:92px;background:#120c0e;box-shadow:0 0 0 3px #4a3a3f,0 50px 120px rgba(0,0,0,.55)}
+#screen{left:18px;top:18px;width:724px;height:1294px;border-radius:76px;overflow:hidden;background:#fff}
+#notch{left:262px;top:14px;width:200px;height:44px;border-radius:24px;background:#120c0e;z-index:30}
+#bar{left:0;top:0;width:724px;height:150px;background:var(--cream);z-index:20;border-bottom:1px solid #e4d9cc}
+#url{left:44px;top:74px;width:636px;height:56px;border-radius:28px;background:#fff;border:1px solid #e0d3c3;font-size:25px;font-weight:500;display:flex;align-items:center;padding-left:56px;color:#3b2f33}
+#lock{left:22px;top:11px;font-size:22px}
+#caret{display:inline-block;width:2px;height:28px;background:#3b2f33;margin-left:2px;vertical-align:middle}
+#content{left:0;top:150px;width:724px;height:1144px;overflow:hidden;background:#fff}
+.view{position:absolute;left:0;top:0;width:724px;height:1144px;overflow:hidden}
+
+/* home */
+#v_home{background:#1b1214}
+#v_home .bg{position:absolute;inset:0;background:url('ufd-hero-divine.jpg') center/cover}
+#v_home .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,14,.55),rgba(20,12,14,.35) 35%,rgba(20,12,14,.9))}
+.nav{position:absolute;left:0;top:0;width:724px;height:110px;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.nav img{height:64px}
+.nav .ham{width:36px;height:24px;border-top:3px solid #fff;border-bottom:3px solid #fff;position:relative}
+.nav .ham:after{content:'';position:absolute;left:0;right:0;top:9px;border-top:3px solid #fff}
+.cart{font-size:30px;color:#fff;position:relative}
+.cart .n{position:absolute;right:-14px;top:-14px;min-width:28px;height:28px;border-radius:14px;background:var(--gold);color:var(--ink);font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.btn{display:flex;align-items:center;justify-content:center;font-weight:700;letter-spacing:.5px}
+.gold{background:var(--gold);color:var(--ink)}
+
+/* product */
+#v_prod{background:var(--cream)}
+.pimg{position:absolute;left:0;top:0;width:724px;height:520px;background:linear-gradient(#f1d9d4,#e8c6c3);display:flex;justify-content:center;align-items:flex-end}
+.pimg img{height:490px}
+.pbody{position:absolute;left:0;top:0;width:724px;padding:0 40px}
+.tabs{display:flex;gap:14px}
+.tab{flex:1;border:2px solid #d9c9b6;border-radius:18px;padding:18px 16px;background:#fff;position:relative}
+.tab .t{font-size:23px;font-weight:700}
+.tab .s{font-size:18px;color:#7b6a62;margin-top:6px;font-weight:500}
+.tab.sel{border-color:var(--ink);background:#fff;box-shadow:0 0 0 3px var(--gold) inset}
+.tab .badge{position:absolute;right:12px;top:-14px;background:var(--rose);color:#fff;font-size:15px;font-weight:700;padding:4px 12px;border-radius:12px}
+.chk{display:flex;align-items:center;gap:18px;margin-top:20px;padding:20px;border:2px dashed #cdb89e;border-radius:18px;background:#fffaf3;font-size:23px;font-weight:600}
+.box{width:36px;height:36px;border-radius:9px;border:3px solid var(--ink);background:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#fff}
+
+/* cart drawer */
+#dim{position:absolute;inset:0;background:rgba(20,12,14,.55)}
+#drawer{position:absolute;left:0;bottom:0;width:724px;height:680px;background:#fff;border-radius:40px 40px 0 0;padding:34px 40px}
+.row{display:flex;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid #eadfd2}
+.row img{width:130px;height:130px;object-fit:cover;border-radius:16px;background:#f1d9d4}
+
+/* checkout */
+#v_co1,#v_co2{background:#fff}
+.cohead{height:96px;border-bottom:1px solid #eadfd2;display:flex;align-items:center;justify-content:space-between;padding:0 34px;background:var(--cream);position:absolute;left:0;top:0;width:724px;z-index:3}
+.cohead .lk{font-size:20px;color:#6e5f58;font-weight:600}
+.scroll{position:absolute;left:0;top:96px;width:724px;padding:30px 40px}
+.h{font-size:28px;font-weight:700;margin:6px 0 16px}
+.f{height:76px;border:2px solid #d6c8b8;border-radius:14px;margin-bottom:14px;padding:0 22px;display:flex;align-items:center;font-size:25px;font-weight:500;position:relative;background:#fff}
+.f .ph{color:#a59488;font-size:22px}
+.f.act{border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,169,122,.35)}
+.f small{position:absolute;left:22px;top:6px;font-size:14px;color:#8a7a70;font-weight:600}
+.f.lab{padding-top:22px}
+.two{display:flex;gap:14px}.two .f{flex:1}
+.ship{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--gold);background:#fbf5ec;border-radius:14px;padding:22px;font-size:23px;font-weight:600}
+.pay{position:absolute;left:40px;right:40px;bottom:34px;height:92px;border-radius:16px;font-size:30px}
+.sumbox{position:absolute;left:0;right:0;bottom:0;height:180px;background:#fff;border-top:1px solid #eadfd2;z-index:4}
+.pm{display:flex;gap:12px;margin-bottom:22px}
+.pm span{border:2px solid #d6c8b8;border-radius:12px;padding:12px 16px;font-size:20px;font-weight:700;color:#4b3d41}
+.pm span.s{border-color:var(--ink);background:#fbf5ec}
+
+/* confirm */
+#v_ok{background:var(--cream)}
+.tick{width:150px;height:150px;border-radius:75px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:92px;color:#fff;font-weight:700}
+.tl{display:flex;gap:22px;align-items:center;padding:22px 24px;border-radius:20px;background:#fff;border:1px solid #eadfd2;margin-bottom:16px}
+.tl .dot{width:64px;height:64px;border-radius:32px;background:var(--plum);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;flex:none}
+.tl b{font-size:25px;display:block}.tl span{font-size:20px;color:#6e5f58;font-weight:500}
+
+/* finger */
+#finger{left:0;top:0;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:48px;background:rgba(201,169,122,.55);border:4px solid #fff;box-shadow:0 8px 30px rgba(0,0,0,.4);z-index:50;opacity:0}
+.ripple{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:5px solid var(--gold);z-index:49;opacity:0}
+.ring{position:absolute;border:5px solid var(--gold);border-radius:22px;z-index:40;opacity:0;pointer-events:none}
+
+/* full-screen scenes */
+.full{position:absolute;inset:0;width:1080px;height:1920px}
+#intro{background:radial-gradient(1000px 900px at 50% 38%,#4a3239,var(--plum) 70%);z-index:100;text-align:center}
+#outro{background:radial-gradient(1000px 900px at 50% 38%,#4a3239,var(--plum) 70%);z-index:100;text-align:center}
+.pill{display:inline-block;padding:16px 34px;border-radius:40px;border:2px solid rgba(201,169,122,.7);color:var(--gold);font-size:28px;font-weight:600;letter-spacing:3px}
+</style></head>
+<body>
+<div id="stage">
+  <!-- persistent UI -->
+  <div id="hdr" class="abs">
+    <div id="prog" class="abs"></div>
+    <div id="stepno" class="abs"></div>
+    <div id="steptitle" class="abs serif"></div>
+  </div>
+
+  <div id="phone" class="abs">
+    <div id="screen" class="abs">
+      <div id="notch" class="abs"></div>
+      <div id="bar" class="abs">
+        <div id="url" class="abs"><span id="lock" class="abs">🔒</span><span id="urltxt"></span><span id="caret"></span></div>
+      </div>
+      <div id="content" class="abs">
+
+        <!-- HOME -->
+        <div class="view" id="v_home">
+          <div class="bg"></div><div class="shade"></div>
+          <div class="nav"><div class="ham"></div><img src="logo.svg"><div class="cart">🛍<span class="n" id="cartn1">0</span></div></div>
+          <div class="abs" style="left:44px;right:44px;top:400px;color:#fff">
+            <div style="font-size:21px;letter-spacing:5px;color:var(--gold);font-weight:600">DIVINE ELIXIR</div>
+            <div class="serif" style="font-size:96px;line-height:1;margin-top:20px">Get your <i style="color:var(--gold)">glow</i> back.</div>
+            <div style="font-size:24px;line-height:1.5;margin-top:26px;opacity:.9">One ritual glass a day, independently lab tested.</div>
+            <div class="btn gold" id="b_glow" style="margin-top:40px;height:96px;font-size:27px">GET YOUR GLOW BACK</div>
+          </div>
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="view" id="v_prod">
+          <div class="pimg" id="pimg"><img src="product-new2.webp_a427e98d_2K-Photoroom.png"></div>
+          <div class="pbody" id="pbody" style="top:520px;background:var(--cream);height:1100px;padding-top:30px">
+            <div style="font-size:19px;letter-spacing:4px;color:#9a7440;font-weight:700">MADE FOR HER</div>
+            <div class="serif" style="font-size:60px;line-height:1.05;margin:10px 0 8px">Divine Elixir</div>
+            <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:6px">
+              <span id="price" style="font-size:46px;font-weight:700">€49,95</span>
+              <span style="font-size:28px;color:#9b8c83;text-decoration:line-through;font-weight:500">€74,95</span>
+              <span style="font-size:19px;font-weight:700;color:#fff;background:var(--rose);padding:5px 12px;border-radius:10px">SALE</span>
+            </div>
+            <div style="font-size:21px;color:#6e5f58;margin-bottom:26px;font-weight:500">30 daily servings · Forest fruits · Halal</div>
+            <div class="tabs" id="tabs">
+              <div class="tab sel" id="tab1"><div class="t">One-Time Purchase</div><div class="s">Buy once, no commitment</div></div>
+              <div class="tab" id="tab2"><span class="badge">SAVE 10%</span><div class="t">Subscribe &amp; Save</div><div class="s">Save 10% · Free shipping</div></div>
+            </div>
+            <div class="chk" id="extra"><div class="box" id="box"></div><div style="flex:1">Add 1 extra bottle<div style="font-size:18px;color:#7b6a62;font-weight:500;margin-top:4px">Optional</div></div><div style="font-weight:700">+ €9,95</div></div>
+            <div class="btn gold" id="b_add" style="margin-top:26px;height:100px;font-size:29px;border-radius:0">ADD TO CART</div>
+            <div style="display:flex;justify-content:space-between;margin-top:30px;font-size:19px;font-weight:600;color:#6e5f58;text-align:center"><div style="flex:1">✓<br>Halal</div><div style="flex:1">✓<br>Lab tested</div><div style="flex:1">✓<br>30-day guarantee</div><div style="flex:1">✓<br>Tracked delivery</div></div>
+          </div>
+          <div class="nav" style="background:rgba(247,241,234,.0)"><div style="width:36px"></div><div></div><div class="cart" style="color:var(--ink)">🛍<span class="n" id="cartn2">0</span></div></div>
+        </div>
+
+        <!-- CART DRAWER -->
+        <div class="view" id="v_cart" style="pointer-events:none">
+          <div id="dim"></div>
+          <div id="drawer">
+            <div style="display:flex;justify-content:space-between;align-items:center"><div class="serif" style="font-size:46px">Your cart</div><div style="font-size:36px;color:#7b6a62">✕</div></div>
+            <div class="row"><img src="C8AC7A5E-A795-45B4-8B90-C165B397691E.png"><div style="flex:1"><div style="font-size:27px;font-weight:700">Divine Elixir</div><div style="font-size:20px;color:#7b6a62;margin-top:6px;font-weight:500" id="cartopt">One-Time Purchase</div>
+              <div style="margin-top:14px;display:inline-flex;border:2px solid #d6c8b8;border-radius:12px;font-size:24px;font-weight:700"><span style="padding:6px 16px">−</span><span style="padding:6px 16px;border-left:2px solid #d6c8b8;border-right:2px solid #d6c8b8" id="qty">1</span><span style="padding:6px 16px">+</span></div></div>
+              <div style="font-size:28px;font-weight:700" id="lineprice">€49,95</div></div>
+            <div style="display:flex;justify-content:space-between;font-size:30px;font-weight:700;margin:26px 0 6px"><span>Subtotal</span><span id="subtot">€49,95</span></div>
+            <div style="font-size:19px;color:#7b6a62;font-weight:500;margin-bottom:26px">Shipping &amp; taxes calculated at checkout</div>
+            <div class="btn gold" id="b_co" style="height:100px;font-size:29px;background:var(--plum);color:var(--cream);border-radius:16px">CHECK OUT</div>
+          </div>
+        </div>
+
+        <!-- CHECKOUT 1: delivery -->
+        <div class="view" id="v_co1">
+          <div class="cohead"><img src="logo.svg" style="height:52px;filter:invert(1) brightness(.2)"><span class="lk">🔒 Secure checkout</span></div>
+          <div class="scroll" id="sc1">
+            <div class="h">Contact</div>
+            <div class="f lab" id="f_email"><small>Email</small><span id="t_email"></span></div>
+            <div class="h" style="margin-top:22px">Delivery</div>
+            <div class="f lab" id="f_country"><small>Country / region</small>Netherlands ⌄</div>
+            <div class="two"><div class="f lab" id="f_fn"><small>First name</small><span id="t_fn"></span></div><div class="f lab" id="f_ln"><small>Last name</small><span id="t_ln"></span></div></div>
+            <div class="f lab" id="f_addr"><small>Address</small><span id="t_addr"></span></div>
+            <div class="two"><div class="f lab" id="f_pc"><small>Postal code</small><span id="t_pc"></span></div><div class="f lab" id="f_city"><small>City</small><span id="t_city"></span></div></div>
+            <div class="f lab" id="f_ph"><small>Phone</small><span id="t_ph"></span></div>
+            <div class="h" style="margin-top:22px">Shipping method</div>
+            <div class="ship" id="shipm"><span>Standard · tracked</span><span>Free</span></div>
+            <div style="height:240px"></div>
+          </div>
+          <div class="sumbox"><div class="btn gold pay" id="b_cont" style="background:var(--plum);color:var(--cream)">CONTINUE TO PAYMENT</div></div>
+        </div>
+
+        <!-- CHECKOUT 2: payment -->
+        <div class="view" id="v_co2">
+          <div class="cohead"><img src="logo.svg" style="height:52px;filter:invert(1) brightness(.2)"><span class="lk">🔒 Secure checkout</span></div>
+          <div class="scroll">
+            <div class="h">Payment</div>
+            <div style="font-size:19px;color:#6e5f58;font-weight:500;margin-bottom:16px">All transactions are secure and encrypted.</div>
+            <div class="pm"><span class="s" id="pm1">Card</span><span>Apple Pay</span><span>Google Pay</span><span>Shop Pay</span></div>
+            <div class="f lab" id="f_card"><small>Card number</small><span id="t_card"></span></div>
+            <div class="two"><div class="f lab" id="f_exp"><small>Expiry (MM / YY)</small><span id="t_exp"></span></div><div class="f lab" id="f_cvc"><small>Security code</small><span id="t_cvc"></span></div></div>
+            <div class="f lab" id="f_nm"><small>Name on card</small><span id="t_nm"></span></div>
+            <div style="margin-top:20px;border-top:1px solid #eadfd2;padding-top:22px">
+              <div style="display:flex;justify-content:space-between;font-size:23px;font-weight:500;margin-bottom:8px"><span>Divine Elixir × 1</span><span id="o_line">€49,95</span></div>
+              <div style="display:flex;justify-content:space-between;font-size:23px;font-weight:500;margin-bottom:8px"><span>Shipping</span><span>Free</span></div>
+              <div style="display:flex;justify-content:space-between;font-size:30px;font-weight:700;margin-top:10px"><span>Total</span><span id="o_tot">€49,95</span></div>
+            </div>
+          </div>
+          <div class="sumbox"><div class="btn gold pay" id="b_pay">PAY NOW</div></div>
+        </div>
+
+        <!-- CONFIRMATION -->
+        <div class="view" id="v_ok">
+          <div class="abs" style="left:0;top:50px;width:724px;display:flex;flex-direction:column;align-items:center">
+            <div class="tick" id="tick">✓</div>
+            <div class="serif" style="font-size:58px;margin-top:22px">Order confirmed</div>
+            <div style="font-size:22px;color:#6e5f58;margin-top:8px;font-weight:500">A confirmation email is on its way to you</div>
+          </div>
+          <div class="abs" style="left:40px;right:40px;top:380px">
+            <div class="tl" id="tl1"><div class="dot">1</div><div><b>Dispatched in 1–2 business days</b><span>From our EU facility</span></div></div>
+            <div class="tl" id="tl2"><div class="dot">2</div><div><b>Tracking sent to your email</b><span>Follow your parcel to your door</span></div></div>
+            <div class="tl" id="tl3"><div class="dot">3</div><div><b>Delivered in 3–7 business days</b><span>Depending on your country</span></div></div>
+            <div class="tl" id="tl4"><div class="dot">✦</div><div><b>30-day money-back guarantee</b><span>Not happy? Contact support within 30 days</span></div></div>
+          </div>
+        </div>
+
+        <div id="rings"></div>
+      </div>
+      <div id="finger" class="abs"></div>
+      <div id="ripples"></div>
+    </div>
+  </div>
+
+  <div id="cap" class="abs"></div>
+
+  <!-- INTRO -->
+  <div class="full" id="intro">
+    <div class="abs" style="left:0;right:0;top:190px"><img id="i_logo" src="logo.svg" style="width:300px"></div>
+    <div class="abs" style="left:0;right:0;top:560px"><span class="pill" id="i_pill">STEP-BY-STEP GUIDE</span></div>
+    <div class="abs serif" id="i_title" style="left:90px;right:90px;top:660px;font-size:118px;line-height:1.02;color:var(--cream)">How to order your <i style="color:var(--gold)">Divine&nbsp;Elixir</i></div>
+    <div class="abs" id="i_sub" style="left:90px;right:90px;top:1040px;font-size:38px;line-height:1.4;color:#d9c7b2;font-weight:500">From our website to checkout in 7 easy steps.<br>It takes about 2 minutes.</div>
+    <div class="abs" id="i_img" style="left:0;right:0;top:1250px;display:flex;justify-content:center"><img src="product-new2.webp_a427e98d_2K-Photoroom.png" style="height:600px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))"></div>
+  </div>
+
+  <!-- OUTRO -->
+  <div class="full" id="outro">
+    <div class="abs" style="left:0;right:0;top:170px"><img src="logo.svg" style="width:260px"></div>
+    <div class="abs serif" id="o_h" style="left:90px;right:90px;top:480px;font-size:110px;line-height:1.04;color:var(--cream)">Ready for your <i style="color:var(--gold)">glow</i>?</div>
+    <div class="abs" id="o_url" style="left:150px;right:150px;top:800px"><div class="btn gold" style="height:130px;font-size:48px;border-radius:70px;letter-spacing:1px">unefemmedivine.com</div></div>
+    <div class="abs" id="o_list" style="left:140px;right:100px;top:1060px;font-size:36px;line-height:1.5;color:#e7d9c7;font-weight:500;text-align:left">
+      <div style="margin-bottom:30px">✦&nbsp; Free shipping on Subscribe &amp; Save</div>
+      <div style="margin-bottom:30px">✦&nbsp; 30-day money-back guarantee</div>
+      <div style="margin-bottom:30px">✦&nbsp; Independently lab tested · Halal</div>
+      <div>✦&nbsp; Questions? ufdsocials@gmail.com</div>
+    </div>
+    <div class="abs" id="o_img" style="left:0;right:0;top:1700px;text-align:center;font-size:30px;letter-spacing:6px;color:var(--gold);font-weight:600">BEAUTY STARTS WITHIN</div>
+  </div>
+</div>
+
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const E=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;          // easeInOutCubic
+const EO=x=>1-Math.pow(1-x,3);
+const P=(t,a,b)=>clamp((t-a)/(b-a));
+const $=id=>document.getElementById(id);
+const el={};
+['hdr','prog','stepno','steptitle','cap','intro','outro','urltxt','caret','finger','ripples','rings','v_home','v_prod','v_cart','v_co1','v_co2','v_ok',
+ 'b_glow','tab1','tab2','extra','box','b_add','cartn1','cartn2','b_co','dim','drawer','sc1','price','cartopt','qty','lineprice','subtot','o_line','o_tot','pimg','pbody',
+ 'f_email','f_fn','f_ln','f_addr','f_pc','f_city','f_ph','shipm','b_cont','f_card','f_exp','f_cvc','f_nm','b_pay','tick','tl1','tl2','tl3','tl4',
+ 't_email','t_fn','t_ln','t_addr','t_pc','t_city','t_ph','t_card','t_exp','t_cvc','t_nm','i_logo','i_pill','i_title','i_sub','i_img','o_h','o_url','o_list','o_img','content'
+].forEach(i=>el[i]=$(i));
+
+// progress dots
+const STEPS=[
+ {a:5,  b:11, t:'Visit our website',            c:'Open your browser and go to <b>unefemmedivine.com</b>'},
+ {a:11, b:17, t:'Open Divine Elixir',            c:'Tap <b>“Get your glow back”</b> to open the product page'},
+ {a:17, b:26, t:'Choose how to buy',   c:'Pick <b>One-Time Purchase</b> or <b>Subscribe &amp; Save</b> (10% off + free shipping)'},
+ {a:26, b:31, t:'Add to cart',                   c:'Tap <b>Add to cart</b>. Your cart shows 1 item'},
+ {a:31, b:38, t:'Review your cart',              c:'Check your order, then tap <b>Check out</b>'},
+ {a:38, b:47, t:'Enter your delivery details',   c:'Fill in your <b>email</b> and <b>delivery address</b>, then choose shipping'},
+ {a:47, b:56, t:'Pay securely',                  c:'Choose your <b>payment method</b>, enter details and tap <b>Pay now</b>'},
+];
+const T_END=72;
+STEPS.forEach(s=>{const i=document.createElement('i');i.innerHTML='<b></b>';el.prog.appendChild(i)});
+
+// finger keyframes: [t,x,y]  (phone-screen coords)
+const FK=[
+ [5,360,900],[8.4,360,900],
+ [10.6,360,1000],[11.4,362,760],[12.3,362,740],         // hovering near GET YOUR GLOW BACK (content y 150+... set below)
+];
+// button centres in SCREEN coords (content top = 150)
+const BTN={glow:[362,150+400+ 0],};
+</script>
+<script>
+// ---- scene script ----
+// screen coords: content offset +150
+const C=150;
+let fingerKeys=[], taps=[];
+function F(t,x,y){fingerKeys.push([t,x,y])}
+function TAP(t){taps.push(t)}
+
+// Positions are measured from layout at runtime for accuracy
+function centre(id,viewScroll=0){
+  const e=$(id);const r=e.getBoundingClientRect(), s=$('screen').getBoundingClientRect();
+  return [r.left-s.left+r.width/2, r.top-s.top+r.height/2];
+}
+let measured=false, M={};
+function measure(){
+  // reset transforms to measure at rest
+  M.glow=centre('b_glow');
+  M.tab2=null;
+  measured=true;
+}
+
+function typed(str,t,a,cps){return str.slice(0,Math.floor(clamp((t-a)*cps,0,str.length)))}
+const show=(e,o)=>{e.style.opacity=o;e.style.visibility=o<=0.001?'hidden':'visible'};
+const win=(t,a,b,f=.45)=>E(P(t,a,a+f))*(1-E(P(t,b-f,b)));
+
+function setCap(i){
+  if(i<0){el.cap.style.opacity=0;return}
+  el.cap.innerHTML=STEPS[i].c;
+}
+
+function render(t){
+  // ===== intro / outro =====
+  const iop=1-E(P(t,4.2,5));
+  el.intro.style.opacity=iop;el.intro.style.visibility=iop<=.001?'hidden':'visible';
+  el.i_logo.style.transform=`scale(${.85+.15*EO(P(t,0,1.2))})`;el.i_logo.style.opacity=EO(P(t,0,.8));
+  el.i_pill.style.opacity=EO(P(t,.6,1.3));
+  el.i_title.style.opacity=EO(P(t,.9,1.8));el.i_title.style.transform=`translateY(${40*(1-EO(P(t,.9,1.8)))}px)`;
+  el.i_sub.style.opacity=EO(P(t,1.8,2.6));
+  el.i_img.style.opacity=EO(P(t,2.4,3.4));el.i_img.style.transform=`translateY(${60*(1-EO(P(t,2.4,3.4)))}px)`;
+
+  const oop=E(P(t,66,67));
+  el.outro.style.opacity=oop;el.outro.style.visibility=oop<=.001?'hidden':'visible';
+  el.o_h.style.opacity=EO(P(t,66.6,67.4));el.o_url.style.opacity=EO(P(t,67.3,68.1));
+  el.o_url.style.transform=`scale(${1+.03*Math.sin(Math.max(0,t-68)*4)})`;
+  el.o_list.style.opacity=EO(P(t,68.1,69.1));el.o_img.style.opacity=EO(P(t,70,71));
+
+  // ===== header / caption =====
+  let si=-1;STEPS.forEach((s,i)=>{if(t>=s.a&&t<s.b)si=i});
+  const afterOrder=t>=56&&t<66;
+  const hdrOn=t>=4.6&&t<66;
+  el.hdr.style.opacity=hdrOn?1:0;
+  let title,no;
+  if(afterOrder){no='YOU’RE DONE';title='What happens next'}
+  else if(si>=0){no=`STEP ${si+1} OF 7`;title=STEPS[si].t}
+  else {no='';title=''}
+  if(el.stepno.dataset.v!==no+title){el.stepno.textContent=no;el.steptitle.textContent=title;el.stepno.dataset.v=no+title}
+  const stepStart=afterOrder?56:(si>=0?STEPS[si].a:0);
+  const hop=hdrOn?EO(P(t,stepStart,stepStart+.5)):0;
+  el.stepno.style.opacity=hop;el.steptitle.style.opacity=hop;el.steptitle.style.transform=`translateY(${24*(1-hop)}px)`;
+  [...el.prog.children].forEach((i,k)=>{
+    const s=STEPS[k];i.firstChild.style.width=(afterOrder?100:clamp((t-s.a)/(s.b-s.a))*100)+'%';
+  });
+  // caption
+  const capOn=t>=5&&t<66;
+  if(afterOrder){el.cap.innerHTML='<div>Your order is confirmed. <b>Enjoy your daily ritual!</b></div>'}
+  else if(si>=0){el.cap.innerHTML='<div>'+STEPS[si].c+'</div>'}
+  el.cap.style.opacity=capOn?EO(P(t,stepStart,stepStart+.5)):0;
+  el.cap.style.transform=`translateY(${20*(1-EO(P(t,stepStart,stepStart+.5)))}px)`;
+  const phoneOn=t>=4.4&&t<66.4;
+  $('phone').style.opacity=phoneOn?EO(P(t,4.5,5.4))*(1-EO(P(t,65.8,66.4))):0;
+  $('phone').style.transform=`translateY(${50*(1-EO(P(t,4.5,5.4)))}px)`;
+
+  // ===== browser bar =====
+  const URL='unefemmedivine.com';
+  let shown=t<5.6?'':(t<8.2?typed(URL,t,5.6,8):URL);
+  el.urltxt.textContent=(t>=5.2&&t<14.0)?shown:'unefemmedivine.com';
+  el.caret.style.display=(t>=5.2&&t<8.6&&Math.floor(t*2)%2==0)?'inline-block':'none';
+
+  // ===== views =====
+  // HOME (visible 5 -> 14.6)
+  const home_op = t<14.2?1:1-E(P(t,14.2,14.8));
+  show(el.v_home,t>=4.4?home_op:0);
+  // page loading wipe at 8.4
+  const load=EO(P(t,8.3,9.2));
+  el.v_home.style.clipPath=`inset(0 0 0 0)`;
+  // before load: white blank with loading bar
+  if(t<8.9){el.v_home.style.filter=`brightness(${.15+.85*load}) `;}else el.v_home.style.filter='none';
+  const glowIn=EO(P(t,8.9,9.8));
+  $('b_glow').style.opacity=.0+glowIn; $('b_glow').style.transform=`translateY(${20*(1-glowIn)}px)`;
+  const pulse=.5+.5*Math.sin(t*7);
+  const gp=(t>10.2&&t<13.6)?pulse:0;
+  $('b_glow').style.boxShadow=`0 0 0 ${gp*14}px rgba(201,169,122,${.45*gp})`;
+  $('b_glow').style.transform+=` scale(${t>=13.3&&t<13.7?1-.05*Math.sin(P(t,13.3,13.7)*Math.PI):1})`;
+  $('cartn1').textContent='0';
+
+  // PRODUCT (14.4 -> 31.2) behind cart (cart overlay 31->38)
+  const prod_op=E(P(t,14.3,15.0));
+  show(el.v_prod,prod_op*(t<37.6?1:0));
+  // product page scroll: start at top, scroll to reveal buy box at ~18.2
+  const sc=E(P(t,15.5,17.6));          // 0..1 from image view to buy box view
+  const scrollY=-sc*330;
+  el.pimg.style.transform=`translateY(${scrollY}px)`;
+  el.pbody.style.transform=`translateY(${scrollY}px)`;
+  // selection state
+  const sel2=t>=21.0&&t<23.2;
+  el.tab1.classList.toggle('sel',!sel2);el.tab2.classList.toggle('sel',sel2);
+  const chk=false;
+  el.box.style.background=chk?'var(--ink)':'#fff';el.box.textContent=chk?'✓':'';
+  // Final choice: show one-time purchase + extra? keep demo simple: back to one-time at 23.2 ? no.
+  // price display
+  el.price.textContent='€49,95';
+  // add to cart pulse
+  const ap=(t>26.5&&t<29.5)?(.5+.5*Math.sin(t*7)):0;
+  el.b_add.style.boxShadow=`0 0 0 ${ap*14}px rgba(201,169,122,${.5*ap})`;
+  const addpress=t>=28.8&&t<29.2?1-.04*Math.sin(P(t,28.8,29.2)*Math.PI):1;
+  el.b_add.style.transform=`scale(${addpress})`;
+  const cartCount=t>=29.2?1:0;
+  el.cartn2.textContent=cartCount;el.cartn2.style.transform=`scale(${t>=29.2&&t<29.7?1+.5*Math.sin(P(t,29.2,29.7)*Math.PI):1})`;
+  el.cartn2.style.display=cartCount?'flex':'none';
+
+  // CART drawer (31.2 -> 38.4)
+  const cartA=P(t,31.0,31.8), cartB=1-P(t,37.6,38.2);
+  const cop=Math.min(cartA,cartB);
+  show(el.v_cart,cop>0?1:0);
+  el.dim.style.opacity=EO(cop);
+  el.drawer.style.transform=`translateY(${(1-EO(cop))*700}px)`;
+  const cop2=(t>35.6&&t<37.6)?(.5+.5*Math.sin(t*7)):0;
+  el.b_co.style.boxShadow=`0 0 0 ${cop2*12}px rgba(201,169,122,${.55*cop2})`;
+  el.b_co.style.transform=`scale(${t>=37.0&&t<37.4?1-.04*Math.sin(P(t,37.0,37.4)*Math.PI):1})`;
+  const bags=(extraAdded=chk);
+  const qtyN=chk?2:1;
+  el.qty.textContent=qtyN;
+  el.cartopt.textContent=sel2?'Subscribe & Save · 10% off':'One-Time Purchase';
+  const base=49.95, extra=chk?9.95:0;
+  const fmt=n=>'€'+n.toFixed(2).replace('.',',');
+  // keep the demo consistent: 1 bottle line (extra bottle shown as qty note)
+  el.qty.textContent='1';
+  const lineP=base+extra;
+  el.lineprice.textContent=fmt(lineP);$('subtot').textContent=fmt(lineP);
+  el.o_line.textContent=fmt(lineP);el.o_tot.textContent=fmt(lineP);
+
+  // CHECKOUT 1 (38 -> 47.6)
+  const c1=E(P(t,37.9,38.6))*(1-E(P(t,46.9,47.5)));
+  show(el.v_co1,c1);
+  el.v_co1.style.transform=`translateX(${(1-E(P(t,37.9,38.6)))*60}px)`;
+  const fields=[
+    ['t_email','f_email','amina@example.com',39.0,14],
+    ['t_fn','f_fn','Amina',40.2,9],
+    ['t_ln','f_ln','Jansen',40.9,9],
+    ['t_addr','f_addr','12 Rose Street',41.6,12],
+    ['t_pc','f_pc','1011 AB',42.5,9],
+    ['t_city','f_city','Amsterdam',43.1,10],
+    ['t_ph','f_ph','+31 6 1234 5678',43.8,12],
+  ];
+  fields.forEach(([tid,fid,s,a,c])=>{
+    $(tid).textContent=typed(s,t,a,c);
+    const act=t>=a-.1&&t<a+s.length/c+.15;
+    $(fid).classList.toggle('act',act);
+  });
+  // scroll checkout form
+  const s1=E(P(t,42.2,43.6))*0+E(P(t,44.0,45.2));
+  el.sc1.style.transform=`translateY(${-(E(P(t,41.6,42.6))*180+E(P(t,44.2,45.3))*280)}px)`;
+  const shipPulse=(t>45.2&&t<46.4)?(.5+.5*Math.sin(t*8)):0;
+  el.shipm.style.boxShadow=`0 0 0 ${shipPulse*10}px rgba(201,169,122,${.4*shipPulse})`;
+  const cp=(t>45.4&&t<46.9)?(.5+.5*Math.sin(t*7)):0;
+  el.b_cont.style.boxShadow=`0 0 0 ${cp*12}px rgba(201,169,122,${.5*cp})`;
+  el.b_cont.style.transform=`scale(${t>=46.5&&t<46.9?1-.04*Math.sin(P(t,46.5,46.9)*Math.PI):1})`;
+
+  // CHECKOUT 2 (47 -> 56.6)
+  const c2=E(P(t,46.9,47.6))*(1-E(P(t,55.8,56.5)));
+  show(el.v_co2,c2);
+  el.v_co2.style.transform=`translateX(${(1-E(P(t,46.9,47.6)))*60}px)`;
+  const f2=[
+    ['t_card','f_card','4242 4242 4242 4242',48.0,12],
+    ['t_exp','f_exp','12 / 29',49.8,6],
+    ['t_cvc','f_cvc','123',50.7,5],
+    ['t_nm','f_nm','Amina Jansen',51.3,9],
+  ];
+  f2.forEach(([tid,fid,s,a,c])=>{
+    $(tid).textContent=typed(s,t,a,c);
+    $(fid).classList.toggle('act',t>=a-.1&&t<a+s.length/c+.15);
+  });
+  const pp=(t>52.6&&t<55.2)?(.5+.5*Math.sin(t*7)):0;
+  el.b_pay.style.boxShadow=`0 0 0 ${pp*14}px rgba(201,169,122,${.55*pp})`;
+  el.b_pay.style.transform=`scale(${t>=54.6&&t<55.0?1-.04*Math.sin(P(t,54.6,55.0)*Math.PI):1})`;
+  // payment processing flash
+  // CONFIRM (56 -> 66)
+  const ok=E(P(t,55.6,56.5))*(1-E(P(t,65.4,66)));
+  show(el.v_ok,ok);
+  el.tick.style.transform=`scale(${EO(P(t,56.2,56.9))*1})`;
+  [['tl1',57.6],['tl2',58.7],['tl3',59.8],['tl4',60.9]].forEach(([id,a])=>{
+    const p=EO(P(t,a,a+.6));$(id).style.opacity=p;$(id).style.transform=`translateX(${40*(1-p)}px)`;
+  });
+
+  // ===== finger =====
+  const FKS=[
+    // t, x, y  (screen coords)
+    [5.0,362,1000,0],
+    [9.9,362,1000,0],
+    [10.8,362,1000,1],
+    [12.4,362,150+0,1],   // placeholder replaced below
+  ];
+  updateFinger(t);
+}
+
+// finger path built from measured button positions
+let FP=null;
+function buildFinger(){
+  const home=$('v_home'),prod=$('v_prod'),cart=$('v_cart'),c1=$('v_co1'),c2=$('v_co2');
+  // measure homes at rest (all views temporarily visible)
+  const pts={};
+  const sr=()=>$('screen').getBoundingClientRect();
+  const ctr=(id)=>{const r=$(id).getBoundingClientRect(),s=sr();return [r.left-s.left+r.width/2,r.top-s.top+r.height/2]};
+  [home,prod,cart,c1,c2].forEach(v=>{v.style.visibility='visible';v.style.opacity=1});
+  home.style.filter='none';
+  pts.glow=ctr('b_glow');
+  // product at scroll state end: pimg/pbody translateY(-560)
+  $('pimg').style.transform='translateY(-330px)';$('pbody').style.transform='translateY(-330px)';
+  pts.tab1=ctr('tab1');pts.tab2=ctr('tab2');pts.extra=ctr('extra');pts.add=ctr('b_add');
+  $('pimg').style.transform='';$('pbody').style.transform='';
+  pts.co=ctr('b_co');
+  $('drawer').style.transform='';
+  pts.cont=ctr('b_cont');pts.pay=ctr('b_pay');
+  FP=pts;
+}
+function updateFinger(t){
+  if(!FP)return;
+  const p=FP;
+  // keyframes: time, x, y
+  const K=[
+    [10.0,420,1180],
+    [12.2,p.glow[0]+10,p.glow[1]+10],
+    [13.3,p.glow[0],p.glow[1]],            // tap 13.4
+    [15.0,p.glow[0]+40,p.glow[1]+300],
+    [18.4,520,980],
+    [20.8,p.tab2[0],p.tab2[1]-0],          // tap tab2 at 21.2
+    [22.2,p.tab2[0],p.tab2[1]],
+    [23.0,p.tab1[0],p.tab1[1]],            // back to one-time at 23.4
+    [24.6,p.extra[0]+80,p.extra[1]-10],
+    [26.2,p.add[0]-60,p.add[1]],
+    [28.6,p.add[0],p.add[1]],              // tap 28.9
+    [30.4,600,700],
+    [34.6,p.co[0]-120,p.co[1]],
+    [36.9,p.co[0],p.co[1]],                // tap 37.1
+    [38.8,560,700],
+    [46.0,p.cont[0]-80,p.cont[1]-40],
+    [46.5,p.cont[0],p.cont[1]],            // tap 46.7
+    [48.0,560,760],
+    [54.4,p.pay[0]-80,p.pay[1]],
+    [54.8,p.pay[0],p.pay[1]],              // tap 54.9
+    [56.4,560,1000],
+  ];
+  // visible windows
+  const vis=(t>=10.0&&t<15.6)||(t>=18.4&&t<31.0)||(t>=34.2&&t<38.0)||(t>=45.6&&t<47.4)||(t>=53.8&&t<55.8);
+  let x=K[0][1],y=K[0][2];
+  for(let i=0;i<K.length-1;i++){
+    if(t>=K[i][0]&&t<K[i+1][0]){const u=E(P(t,K[i][0],K[i+1][0]));x=K[i][1]+(K[i+1][1]-K[i][1])*u;y=K[i][2]+(K[i+1][2]-K[i][2])*u}
+  }
+  if(t>=K[K.length-1][0]){x=K[K.length-1][1];y=K[K.length-1][2]}
+  const f=el.finger;
+  const taps=[13.4,21.2,23.4,28.9,37.1,46.7,54.9];
+  let press=0;taps.forEach(a=>{if(t>=a-.12&&t<a+.25)press=Math.sin(P(t,a-.12,a+.25)*Math.PI)});
+  f.style.left=x+'px';f.style.top=y+'px';
+  f.style.opacity=vis?1:0;
+  f.style.transform=`scale(${1-.22*press})`;
+  // ripples
+  const R=el.ripples;R.innerHTML='';
+  taps.forEach(a=>{
+    if(t>=a&&t<a+.7){
+      const u=EO(P(t,a,a+.7));
+      // ripple position = finger position at tap time
+      const pos=posAt(a,K);
+      const d=document.createElement('div');d.className='ripple';
+      d.style.left=pos[0]+'px';d.style.top=pos[1]+'px';
+      d.style.opacity=(1-u)*.9;d.style.transform=`scale(${.6+u*1.9})`;
+      R.appendChild(d);
+    }
+  });
+}
+function posAt(t,K){
+  let x=K[0][1],y=K[0][2];
+  for(let i=0;i<K.length-1;i++){
+    if(t>=K[i][0]&&t<K[i+1][0]){const u=E(P(t,K[i][0],K[i+1][0]));x=K[i][1]+(K[i+1][1]-K[i][1])*u;y=K[i][2]+(K[i+1][2]-K[i][2])*u}
+  }
+  if(t>=K[K.length-1][0]){x=K[K.length-1][1];y=K[K.length-1][2]}
+  return [x,y];
+}
+
+window.__ready=document.fonts.ready.then(()=>new Promise(r=>setTimeout(r,300))).then(()=>{buildFinger();window.render=render;render(0);return true});
+</script>
+</body></html>

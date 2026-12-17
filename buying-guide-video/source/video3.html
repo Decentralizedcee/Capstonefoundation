@@ -433,12 +433,8 @@ const WP=[[0,0],[2.8,4.3],[9.8,12.6],[17.8,22.2],[24.6,30.4],[28.6,36.5],[29.0,3
 function W(t){for(let i=0;i<WP.length-1;i++){if(t>=WP[i][0]&&t<WP[i+1][0]){const u=(t-WP[i][0])/(WP[i+1][0]-WP[i][0]);return WP[i][1]+u*(WP[i+1][1]-WP[i][1])}}return WP[WP.length-1][1]}
 function render(t){
   renderOld(W(t));
-  const ff=(t>=25.0&&t<28.5)||(t>=29.0&&t<30.8);
-  el.ffb.style.opacity=ff?EO(P(t,t<28.6?25.0:29.0,(t<28.6?25.0:29.0)+.3))*(.75+.25*Math.sin(t*9)):0;
 }
-(function(){const b=document.createElement('div');b.id='ffb';b.textContent='⏩  Fast-forwarded';
- b.style.cssText='position:absolute;left:270px;top:24px;transform:translateX(-50%);z-index:60;background:var(--plum);color:var(--gold);font-weight:700;font-size:22px;letter-spacing:1px;padding:12px 24px;border-radius:26px;opacity:0;box-shadow:0 10px 30px rgba(0,0,0,.35);white-space:nowrap';
- $('content').appendChild(b)})();
+
 
 let FP=null;
 function buildFinger(){

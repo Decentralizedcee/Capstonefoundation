@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'DM Serif Display';font-weight:400;src:url('fonts/DMSerifDisplay-400.ttf');}
+@font-face{font-family:'Montserrat';font-weight:400;src:url('fonts/Montserrat-400.ttf');}
+@font-face{font-family:'Montserrat';font-weight:500;src:url('fonts/Montserrat-500.ttf');}
+@font-face{font-family:'Montserrat';font-weight:600;src:url('fonts/Montserrat-600.ttf');}
+@font-face{font-family:'Montserrat';font-weight:700;src:url('fonts/Montserrat-700.ttf');}
+:root{--gold:#C9A97A;--gold2:#D4B27C;--plum:#2E2226;--ink:#1E1518;--cream:#F7F1EA;--blush:#EBD3CF;--rose:#8A3B4B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--plum);font-family:'Montserrat',sans-serif;color:var(--ink)}
+#stage{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:
+ radial-gradient(900px 700px at 85% 8%,rgba(201,169,122,.22),transparent 60%),
+ radial-gradient(900px 800px at 0% 100%,rgba(138,59,75,.35),transparent 60%),var(--plum)}
+.abs{position:absolute}
+.serif{font-family:'DM Serif Display',serif;font-weight:400}
+
+/* header */
+#hdr{left:0;top:0;width:1080px;height:330px}
+#prog{left:90px;top:70px;width:900px;height:10px;display:flex;gap:10px}
+#prog i{flex:1;border-radius:6px;background:rgba(247,241,234,.18);position:relative;overflow:hidden}
+#prog i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--gold);border-radius:6px}
+#stepno{left:90px;top:118px;font-size:30px;letter-spacing:7px;font-weight:600;color:var(--gold)}
+#steptitle{left:90px;top:170px;width:900px;font-size:76px;line-height:1.05;color:var(--cream)}
+/* caption */
+#cap{left:90px;top:1700px;width:900px;height:170px;border-radius:30px;background:rgba(247,241,234,.97);display:flex;align-items:center;padding:0 44px;font-size:37px;line-height:1.3;font-weight:500;color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+#cap b{color:#9a7440;font-weight:700}
+
+/* phone */
+#phone{left:160px;top:340px;width:760px;height:1330px;border-radius:92px;background:#120c0e;box-shadow:0 0 0 3px #4a3a3f,0 50px 120px rgba(0,0,0,.55)}
+#screen{left:18px;top:18px;width:724px;height:1294px;border-radius:76px;overflow:hidden;background:#fff}
+#notch{left:262px;top:14px;width:200px;height:44px;border-radius:24px;background:#120c0e;z-index:30}
+#bar{left:0;top:0;width:724px;height:150px;background:var(--cream);z-index:20;border-bottom:1px solid #e4d9cc}
+#url{left:44px;top:74px;width:636px;height:56px;border-radius:28px;background:#fff;border:1px solid #e0d3c3;font-size:25px;font-weight:500;display:flex;align-items:center;padding-left:56px;color:#3b2f33}
+#lock{left:22px;top:11px;font-size:22px}
+#caret{display:inline-block;width:2px;height:28px;background:#3b2f33;margin-left:2px;vertical-align:middle}
+#content{left:0;top:150px;width:724px;height:1144px;overflow:hidden;background:#fff}
+.view{position:absolute;left:0;top:0;width:724px;height:1144px;overflow:hidden}
+
+/* home */
+#v_home{background:#1b1214}
+#v_home .bg{position:absolute;inset:0;background:url('ufd-hero-divine.jpg') center/cover}
+#v_home .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,14,.55),rgba(20,12,14,.35) 35%,rgba(20,12,14,.9))}
+.nav{position:absolute;left:0;top:0;width:724px;height:110px;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.nav img{height:64px}
+.nav .ham{width:36px;height:24px;border-top:3px solid #fff;border-bottom:3px solid #fff;position:relative}
+.nav .ham:after{content:'';position:absolute;left:0;right:0;top:9px;border-top:3px solid #fff}
+.cart{font-size:30px;color:#fff;position:relative}
+.cart .n{position:absolute;right:-14px;top:-14px;min-width:28px;height:28px;border-radius:14px;background:var(--gold);color:var(--ink);font-size:17px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.btn{display:flex;align-items:center;justify-content:center;font-weight:700;letter-spacing:.5px}
+.gold{background:var(--gold);color:var(--ink)}
+
+/* product */
+#v_prod{background:var(--cream)}
+.pimg{position:absolute;left:0;top:0;width:724px;height:520px;background:linear-gradient(#f1d9d4,#e8c6c3);display:flex;justify-content:center;align-items:flex-end}
+.pimg img{height:490px}
+.pbody{position:absolute;left:0;top:0;width:724px;padding:0 40px}
+.tabs{display:flex;gap:14px}
+.tab{flex:1;border:2px solid #d9c9b6;border-radius:18px;padding:18px 16px;background:#fff;position:relative}
+.tab .t{font-size:23px;font-weight:700}
+.tab .s{font-size:18px;color:#7b6a62;margin-top:6px;font-weight:500}
+.tab.sel{border-color:var(--ink);background:#fff;box-shadow:0 0 0 3px var(--gold) inset}
+.tab .badge{position:absolute;right:12px;top:-14px;background:var(--rose);color:#fff;font-size:15px;font-weight:700;padding:4px 12px;border-radius:12px}
+.chk{display:flex;align-items:center;gap:18px;margin-top:20px;padding:20px;border:2px dashed #cdb89e;border-radius:18px;background:#fffaf3;font-size:23px;font-weight:600}
+.box{width:36px;height:36px;border-radius:9px;border:3px solid var(--ink);background:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#fff}
+
+.acct{display:inline-block;width:36px;height:36px;position:relative;margin-right:26px;vertical-align:middle}
+.acct:before{content:'';position:absolute;left:11px;top:2px;width:14px;height:14px;border-radius:50%;border:3px solid currentColor}
+.acct:after{content:'';position:absolute;left:4px;top:20px;width:28px;height:14px;border-radius:14px 14px 0 0;border:3px solid currentColor;border-bottom:0}
+#urlcall{left:150px;top:166px;z-index:26;background:var(--gold);color:var(--ink);font-weight:700;font-size:25px;padding:14px 26px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#urlcall:before{content:'';position:absolute;left:50px;top:-12px;border:12px solid transparent;border-top:0;border-bottom:14px solid var(--gold)}
+#urlring{left:36px;top:66px;width:652px;height:72px;border:5px solid var(--gold);border-radius:38px;z-index:25;opacity:0;pointer-events:none}
+#toast{left:50px;right:50px;top:24px;z-index:12;background:var(--plum);color:var(--cream);border-radius:18px;padding:20px 26px;font-size:24px;font-weight:600;box-shadow:0 14px 40px rgba(0,0,0,.3);opacity:0}
+/* sign in */
+#v_sign{background:#fff}
+.sb{display:flex;align-items:center;justify-content:center;gap:12px;height:84px;border-radius:14px;font-size:26px;font-weight:600;margin-bottom:16px}
+/* cart drawer */
+#dim{position:absolute;inset:0;background:rgba(20,12,14,.55)}
+#drawer{position:absolute;left:0;bottom:0;width:724px;height:680px;background:#fff;border-radius:40px 40px 0 0;padding:34px 40px}
+.row{display:flex;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid #eadfd2}
+.row img{width:130px;height:130px;object-fit:cover;border-radius:16px;background:#f1d9d4}
+
+/* checkout */
+#v_co1,#v_co2{background:#fff}
+.cohead{height:96px;border-bottom:1px solid #eadfd2;display:flex;align-items:center;justify-content:space-between;padding:0 34px;background:var(--cream);position:absolute;left:0;top:0;width:724px;z-index:3}
+.cohead .lk{font-size:20px;color:#6e5f58;font-weight:600}
+.scroll{position:absolute;left:0;top:96px;width:724px;padding:30px 40px}
+.h{font-size:28px;font-weight:700;margin:6px 0 16px}
+.f{height:76px;border:2px solid #d6c8b8;border-radius:14px;margin-bottom:14px;padding:0 22px;display:flex;align-items:center;font-size:25px;font-weight:500;position:relative;background:#fff}
+.f .ph{color:#a59488;font-size:22px}
+.f.act{border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,169,122,.35)}
+.f small{position:absolute;left:22px;top:6px;font-size:14px;color:#8a7a70;font-weight:600}
+.f.lab{padding-top:22px}
+.two{display:flex;gap:14px}.two .f{flex:1}
+.ship{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--gold);background:#fbf5ec;border-radius:14px;padding:22px;font-size:23px;font-weight:600}
+.pay{position:absolute;left:40px;right:40px;bottom:34px;height:92px;border-radius:16px;font-size:30px}
+.sumbox{position:absolute;left:0;right:0;bottom:0;height:180px;background:#fff;border-top:1px solid #eadfd2;z-index:4}
+.pm{display:flex;gap:12px;margin-bottom:22px}
+.pm span{border:2px solid #d6c8b8;border-radius:12px;padding:12px 16px;font-size:20px;font-weight:700;color:#4b3d41}
+.pm span.s{border-color:var(--ink);background:#fbf5ec}
+
+/* confirm */
+#v_ok{background:var(--cream)}
+.tick{width:150px;height:150px;border-radius:75px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:92px;color:#fff;font-weight:700}
+.tl{display:flex;gap:22px;align-items:center;padding:22px 24px;border-radius:20px;background:#fff;border:1px solid #eadfd2;margin-bottom:16px}
+.tl .dot{width:64px;height:64px;border-radius:32px;background:var(--plum);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;flex:none}
+.tl b{font-size:25px;display:block}.tl span{font-size:20px;color:#6e5f58;font-weight:500}
+
+/* finger */
+#finger{left:0;top:0;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:48px;background:rgba(201,169,122,.55);border:4px solid #fff;box-shadow:0 8px 30px rgba(0,0,0,.4);z-index:50;opacity:0}
+.ripple{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;border:5px solid var(--gold);z-index:49;opacity:0}
+.ring{position:absolute;border:5px solid var(--gold);border-radius:22px;z-index:40;opacity:0;pointer-events:none}
+
+/* full-screen scenes */
+.full{position:absolute;inset:0;width:1080px;height:1920px}
+#intro{background:radial-gradient(1000px 900px at 50% 38%,#4a3239,var(--plum) 70%);z-index:100;text-align:center}
+#outro{background:radial-gradient(1000px 900px at 50% 38%,#4a3239,var(--plum) 70%);z-index:100;text-align:center}
+.pill{display:inline-block;padding:16px 34px;border-radius:40px;border:2px solid rgba(201,169,122,.7);color:var(--gold);font-size:28px;font-weight:600;letter-spacing:3px}
+</style></head>
+<body>
+<div id="stage">
+  <!-- persistent UI -->
+  <div id="hdr" class="abs">
+    <div id="prog" class="abs"></div>
+    <div id="stepno" class="abs"></div>
+    <div id="steptitle" class="abs serif"></div>
+  </div>
+
+  <div id="phone" class="abs">
+    <div id="screen" class="abs">
+      <div id="notch" class="abs"></div>
+      <div id="bar" class="abs">
+        <div id="urlring" class="abs"></div><div id="urlcall" class="abs">Our website address</div><div id="url" class="abs"><span id="lock" class="abs">🔒</span><span id="urltxt"></span><span id="caret"></span></div>
+      </div>
+      <div id="content" class="abs">
+
+        <!-- HOME -->
+        <div class="view" id="v_home">
+          <div class="bg"></div><div class="shade"></div>
+          <div class="nav"><div class="ham"></div><img src="logo.svg"><div class="cart">🛍<span class="n" id="cartn1">0</span></div></div>
+          <div class="abs" style="left:44px;right:44px;top:400px;color:#fff">
+            <div style="font-size:21px;letter-spacing:5px;color:var(--gold);font-weight:600">DIVINE ELIXIR</div>
+            <div class="serif" style="font-size:96px;line-height:1;margin-top:20px">Get your <i style="color:var(--gold)">glow</i> back.</div>
+            <div style="font-size:24px;line-height:1.5;margin-top:26px;opacity:.9">One ritual glass a day, independently lab tested.</div>
+            <div class="btn gold" id="b_glow" style="margin-top:40px;height:96px;font-size:27px">GET YOUR GLOW BACK</div>
+          </div>
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="view" id="v_prod">
+          <div class="pimg" id="pimg"><img src="product-new2.webp_a427e98d_2K-Photoroom.png"></div>
+          <div class="pbody" id="pbody" style="top:520px;background:var(--cream);height:1100px;padding-top:30px">
+            <div style="font-size:19px;letter-spacing:4px;color:#9a7440;font-weight:700">MADE FOR HER</div>
+            <div class="serif" style="font-size:60px;line-height:1.05;margin:10px 0 8px">Divine Elixir</div>
+            <div style="display:flex;align-items:baseline;gap:16px;margin-bottom:6px">
+              <span id="price" style="font-size:46px;font-weight:700">€49,95</span>
+              <span style="font-size:28px;color:#9b8c83;text-decoration:line-through;font-weight:500">€74,95</span>
+              <span style="font-size:19px;font-weight:700;color:#fff;background:var(--rose);padding:5px 12px;border-radius:10px">SALE</span>
+            </div>
+            <div style="font-size:21px;color:#6e5f58;margin-bottom:26px;font-weight:500">30 daily servings · Forest fruits · Halal</div>
+            <div class="tabs" id="tabs">
+              <div class="tab sel" id="tab1"><div class="t">One-Time Purchase</div><div class="s">Buy once, no commitment</div></div>
+              <div class="tab" id="tab2"><span class="badge">SAVE 10%</span><div class="t">Subscribe &amp; Save</div><div class="s">Save 10% · Free shipping</div></div>
+            </div>
+            <div class="chk" id="extra"><div class="box" id="box"></div><div style="flex:1">Add 1 extra bottle<div style="font-size:18px;color:#7b6a62;font-weight:500;margin-top:4px">Optional</div></div><div style="font-weight:700">+ €9,95</div></div>
+            <div class="btn gold" id="b_add" style="margin-top:26px;height:100px;font-size:29px;border-radius:0">ADD TO CART</div>
+            <div style="display:flex;justify-content:space-between;margin-top:30px;font-size:19px;font-weight:600;color:#6e5f58;text-align:center"><div style="flex:1">✓<br>Halal</div><div style="flex:1">✓<br>Lab tested</div><div style="flex:1">✓<br>30-day guarantee</div><div style="flex:1">✓<br>Tracked delivery</div></div>
+          </div>
+          <div class="nav" style="background:rgba(247,241,234,.0)"><div style="width:36px"></div><div></div><div class="cart" style="color:var(--ink)"><span class="acct" id="acct"></span>🛍<span class="n" id="cartn2">0</span></div></div>
+        </div>
+
+        <!-- SIGN IN -->
+        <div class="view" id="v_sign">
+          <div class="abs" style="left:0;right:0;top:50px;text-align:center"><img src="logo.svg" style="height:110px;filter:invert(1) brightness(.32) sepia(.6) hue-rotate(300deg)"></div>
+          <div class="abs" id="signnote" style="left:40px;right:40px;top:200px;text-align:center"><span style="display:inline-block;background:var(--gold);color:var(--ink);font-size:24px;font-weight:700;padding:14px 26px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.2)">New here? Any option creates your account</span></div>
+          <div class="abs" style="left:48px;right:48px;top:310px">
+            <div class="serif" style="font-size:52px">Sign in</div>
+            <div style="font-size:23px;color:#6e6259;margin:6px 0 28px;font-weight:500">Sign in or create an account</div>
+            <div class="sb" id="b_shop" style="background:#5433EB;color:#fff">Continue with <b style="font-size:30px;letter-spacing:-1px">shop</b></div>
+            <div class="sb" id="b_google" style="background:#fff;border:2px solid #d6d6d6;color:#1b1b1b"><span style="font-weight:700;font-size:30px"><span style="color:#4285F4">G</span></span><span id="gtxt">Continue with Google</span></div>
+            <div style="display:flex;align-items:center;gap:16px;color:#7b7b7b;font-size:22px;margin:22px 0"><div style="flex:1;border-top:2px solid #e3e3e3"></div>or<div style="flex:1;border-top:2px solid #e3e3e3"></div></div>
+            <div style="height:84px;border:2px solid #d6d6d6;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:24px;color:#8c8c8c;font-weight:500"><span>Email</span><span style="color:#1b1b1b;font-size:30px">→</span></div>
+            <div style="display:flex;align-items:center;gap:14px;margin-top:22px;font-size:21px;color:#333;font-weight:500"><div style="width:30px;height:30px;border-radius:8px;background:#7a1f3d;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px">✓</div>Email me with news and offers</div>
+          </div>
+        </div>
+
+        <div class="abs" id="toast">✓ You’re signed in. Welcome!</div>
+
+        <!-- CART DRAWER -->
+        <div class="view" id="v_cart" style="pointer-events:none">
+          <div id="dim"></div>
+          <div id="drawer">
+            <div style="display:flex;justify-content:space-between;align-items:center"><div class="serif" style="font-size:46px">Your cart</div><div style="font-size:36px;color:#7b6a62">✕</div></div>
+            <div class="row"><img src="C8AC7A5E-A795-45B4-8B90-C165B397691E.png"><div style="flex:1"><div style="font-size:27px;font-weight:700">Divine Elixir</div><div style="font-size:20px;color:#7b6a62;margin-top:6px;font-weight:500" id="cartopt">One-Time Purchase</div>
+              <div style="margin-top:14px;display:inline-flex;border:2px solid #d6c8b8;border-radius:12px;font-size:24px;font-weight:700"><span style="padding:6px 16px">−</span><span style="padding:6px 16px;border-left:2px solid #d6c8b8;border-right:2px solid #d6c8b8" id="qty">1</span><span style="padding:6px 16px">+</span></div></div>
+              <div style="font-size:28px;font-weight:700" id="lineprice">€49,95</div></div>
+            <div style="display:flex;justify-content:space-between;font-size:30px;font-weight:700;margin:26px 0 6px"><span>Subtotal</span><span id="subtot">€49,95</span></div>
+            <div style="font-size:19px;color:#7b6a62;font-weight:500;margin-bottom:26px">Shipping &amp; taxes calculated at checkout</div>
+            <div class="btn gold" id="b_co" style="height:100px;font-size:29px;background:var(--plum);color:var(--cream);border-radius:16px">CHECK OUT</div>
+          </div>
+        </div>
+
+        <!-- CHECKOUT 1: delivery -->
+        <div class="view" id="v_co1">
+          <div class="cohead"><img src="logo.svg" style="height:52px;filter:invert(1) brightness(.2)"><span class="lk">🔒 Secure checkout</span></div>
+          <div class="scroll" id="sc1">
+            <div class="h">Contact</div>
+            <div class="f lab" id="f_email"><small>Email</small><span id="t_email"></span></div>
+            <div class="h" style="margin-top:22px">Delivery</div>
+            <div class="f lab" id="f_country"><small>Country / region</small>Netherlands ⌄</div>
+            <div class="two"><div class="f lab" id="f_fn"><small>First name</small><span id="t_fn"></span></div><div class="f lab" id="f_ln"><small>Last name</small><span id="t_ln"></span></div></div>
+            <div class="f lab" id="f_addr"><small>Address</small><span id="t_addr"></span></div>
+            <div class="two"><div class="f lab" id="f_pc"><small>Postal code</small><span id="t_pc"></span></div><div class="f lab" id="f_city"><small>City</small><span id="t_city"></span></div></div>
+            <div class="f lab" id="f_ph"><small>Phone</small><span id="t_ph"></span></div>
+            <div class="h" style="margin-top:22px">Shipping method</div>
+            <div class="ship" id="shipm"><span>Standard · tracked</span><span>Free</span></div>
+            <div style="height:240px"></div>
+          </div>
+          <div class="sumbox"><div class="btn gold pay" id="b_cont" style="background:var(--plum);color:var(--cream)">CONTINUE TO PAYMENT</div></div>
+        </div>
+
+        <!-- CHECKOUT 2: payment -->
+        <div class="view" id="v_co2">
+          <div class="cohead"><img src="logo.svg" style="height:52px;filter:invert(1) brightness(.2)"><span class="lk">🔒 Secure checkout</span></div>
+          <div class="scroll">
+            <div class="h">Payment</div>
+            <div style="font-size:19px;color:#6e5f58;font-weight:500;margin-bottom:16px">All transactions are secure and encrypted.</div>
+            <div class="pm"><span class="s" id="pm1">Card</span><span>Apple Pay</span><span>Google Pay</span><span>Shop Pay</span></div>
+            <div class="f lab" id="f_card"><small>Card number</small><span id="t_card"></span></div>
+            <div class="two"><div class="f lab" id="f_exp"><small>Expiry (MM / YY)</small><span id="t_exp"></span></div><div class="f lab" id="f_cvc"><small>Security code</small><span id="t_cvc"></span></div></div>
+            <div class="f lab" id="f_nm"><small>Name on card</small><span id="t_nm"></span></div>
+            <div style="margin-top:20px;border-top:1px solid #eadfd2;padding-top:22px">
+              <div style="display:flex;justify-content:space-between;font-size:23px;font-weight:500;margin-bottom:8px"><span>Divine Elixir × 1</span><span id="o_line">€49,95</span></div>
+              <div style="display:flex;justify-content:space-between;font-size:23px;font-weight:500;margin-bottom:8px"><span>Shipping</span><span>Free</span></div>
+              <div style="display:flex;justify-content:space-between;font-size:30px;font-weight:700;margin-top:10px"><span>Total</span><span id="o_tot">€49,95</span></div>
+            </div>
+          </div>
+          <div class="sumbox"><div class="btn gold pay" id="b_pay">PAY NOW</div></div>
+        </div>
+
+        <!-- CONFIRMATION -->
+        <div class="view" id="v_ok">
+          <div class="abs" style="left:0;top:50px;width:724px;display:flex;flex-direction:column;align-items:center">
+            <div class="tick" id="tick">✓</div>
+            <div class="serif" style="font-size:58px;margin-top:22px">Order confirmed</div>
+            <div style="font-size:22px;color:#6e5f58;margin-top:8px;font-weight:500">A confirmation email is on its way to you</div>
+          </div>
+          <div class="abs" style="left:40px;right:40px;top:380px">
+            <div class="tl" id="tl1"><div class="dot">1</div><div><b>Dispatched in 1–2 business days</b><span>From our EU facility</span></div></div>
+            <div class="tl" id="tl2"><div class="dot">2</div><div><b>Tracking sent to your email</b><span>Follow your parcel to your door</span></div></div>
+            <div class="tl" id="tl3"><div class="dot">3</div><div><b>Delivered in 3–7 business days</b><span>Depending on your country</span></div></div>
+            <div class="tl" id="tl4"><div class="dot">✦</div><div><b>30-day money-back guarantee</b><span>Not happy? Contact support within 30 days</span></div></div>
+          </div>
+        </div>
+
+        <div id="rings"></div>
+      </div>
+      <div id="finger" class="abs"></div>
+      <div id="ripples"></div>
+    </div>
+  </div>
+
+  <div id="cap" class="abs"></div>
+
+  <!-- INTRO -->
+  <div class="full" id="intro">
+    <div class="abs" style="left:0;right:0;top:190px"><img id="i_logo" src="logo.svg" style="width:300px"></div>
+    <div class="abs" style="left:0;right:0;top:560px"><span class="pill" id="i_pill">STEP-BY-STEP GUIDE</span></div>
+    <div class="abs serif" id="i_title" style="left:90px;right:90px;top:660px;font-size:118px;line-height:1.02;color:var(--cream)">How to order your <i style="color:var(--gold)">Divine&nbsp;Elixir</i></div>
+    <div class="abs" id="i_sub" style="left:90px;right:90px;top:1040px;font-size:38px;line-height:1.4;color:#d9c7b2;font-weight:500">From our website to checkout<br>in 4 easy steps. Under a minute.</div>
+    <div class="abs" id="i_img" style="left:0;right:0;top:1250px;display:flex;justify-content:center"><img src="product-new2.webp_a427e98d_2K-Photoroom.png" style="height:600px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))"></div>
+  </div>
+
+  <!-- OUTRO -->
+  <div class="full" id="outro">
+    <div class="abs" style="left:0;right:0;top:170px"><img src="logo.svg" style="width:260px"></div>
+    <div class="abs serif" id="o_h" style="left:90px;right:90px;top:480px;font-size:110px;line-height:1.04;color:var(--cream)">Ready for your <i style="color:var(--gold)">glow</i>?</div>
+    <div class="abs" id="o_url" style="left:150px;right:150px;top:800px"><div class="btn gold" style="height:130px;font-size:48px;border-radius:70px;letter-spacing:1px">unefemmedivine.com</div></div>
+    <div class="abs" id="o_list" style="left:140px;right:100px;top:1060px;font-size:36px;line-height:1.5;color:#e7d9c7;font-weight:500;text-align:left">
+      <div style="margin-bottom:30px">✦&nbsp; Free shipping on Subscribe &amp; Save</div>
+      <div style="margin-bottom:30px">✦&nbsp; 30-day money-back guarantee</div>
+      <div style="margin-bottom:30px">✦&nbsp; Independently lab tested · Halal</div>
+      <div>✦&nbsp; Questions? ufdsocials@gmail.com</div>
+    </div>
+    <div class="abs" id="o_img" style="left:0;right:0;top:1700px;text-align:center;font-size:30px;letter-spacing:6px;color:var(--gold);font-weight:600">BEAUTY STARTS WITHIN</div>
+  </div>
+</div>
+
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const E=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const EO=x=>1-Math.pow(1-x,3);
+const P=(t,a,b)=>clamp((t-a)/(b-a));
+const $=id=>document.getElementById(id);
+const el=new Proxy({}, {get:(o,k)=>o[k]||(o[k]=$(k))});
+const TOTAL=55;
+const STEPS=[
+ {a:4.3, b:12.6, t:'Visit our website',        c:'Visit our website <b>unefemmedivine.com</b> and tap <b>“Get your glow back”</b>'},
+ {a:12.6,b:22.2, t:'Sign up or log in',        c:'Continue with <b>Google</b>, <b>Shop</b> or your <b>email</b>. New here? This creates your account'},
+ {a:22.2,b:30.4, t:'Choose and add to cart',   c:'Pick <b>One-Time Purchase</b> or <b>Subscribe &amp; Save</b>, tap <b>Add to cart</b>, then <b>Check out</b>'},
+ {a:30.4,b:42.2, t:'Delivery and payment',     c:'Enter your <b>delivery details</b>, choose your <b>payment method</b> and tap <b>Pay now</b>'},
+];
+const DONE_A=42.2, DONE_B=50.4, OUT_A=50.4;
+STEPS.forEach(()=>{const i=document.createElement('i');i.innerHTML='<b></b>';el.prog.appendChild(i)});
+const typed=(str,t,a,cps)=>str.slice(0,Math.floor(clamp((t-a)*cps,0,str.length)));
+const show=(e,o)=>{e.style.opacity=o;e.style.visibility=o<=0.001?'hidden':'visible'};
+const pulseAt=(t,a,b)=>(t>a&&t<b)?(.5+.5*Math.sin(t*7)):0;
+const press=(t,a)=>t>=a&&t<a+.4?1-.05*Math.sin(P(t,a,a+.4)*Math.PI):1;
+const fmt=n=>'€'+n.toFixed(2).replace('.',',');
+
+function render(t){
+  // intro / outro
+  const iop=1-E(P(t,3.5,4.2));
+  show(el.intro,iop);
+  el.i_logo.style.transform=`scale(${.85+.15*EO(P(t,0,.8))})`;el.i_logo.style.opacity=EO(P(t,0,.5));
+  el.i_pill.style.opacity=EO(P(t,.3,.8));
+  el.i_title.style.opacity=EO(P(t,.4,1.1));el.i_title.style.transform=`translateY(${40*(1-EO(P(t,.4,1.1)))}px)`;
+  el.i_sub.style.opacity=EO(P(t,1.0,1.7));
+  el.i_img.style.opacity=EO(P(t,1.3,2.1));el.i_img.style.transform=`translateY(${60*(1-EO(P(t,1.3,2.1)))}px)`;
+  const oop=E(P(t,OUT_A-.2,OUT_A+.6));
+  show(el.outro,oop);
+  el.o_h.style.opacity=EO(P(t,OUT_A+.2,OUT_A+.9));el.o_url.style.opacity=EO(P(t,OUT_A+.6,OUT_A+1.3));
+  el.o_url.style.transform=`scale(${1+.03*Math.sin(Math.max(0,t-OUT_A-1.3)*4)})`;
+  el.o_list.style.opacity=EO(P(t,OUT_A+1.2,OUT_A+1.9));el.o_img.style.opacity=EO(P(t,OUT_A+2.6,OUT_A+3.2));
+
+  // header + caption
+  let si=-1;STEPS.forEach((s,i)=>{if(t>=s.a&&t<s.b)si=i});
+  const done=t>=DONE_A&&t<DONE_B;
+  const hdrOn=t>=4.1&&t<DONE_B;
+  el.hdr.style.opacity=hdrOn?1:0;
+  let no='',title='';
+  if(done){no='YOU’RE DONE';title='What happens next'}else if(si>=0){no=`STEP ${si+1} OF 4`;title=STEPS[si].t}
+  if(el.stepno.dataset.v!==no+title){el.stepno.textContent=no;el.steptitle.textContent=title;el.stepno.dataset.v=no+title;
+    el.cap.innerHTML='<div>'+(done?'Your order is confirmed. <b>Enjoy your daily ritual!</b>':(si>=0?STEPS[si].c:''))+'</div>'}
+  const st=done?DONE_A:(si>=0?STEPS[si].a:0);
+  const hop=hdrOn?EO(P(t,st,st+.45)):0;
+  el.stepno.style.opacity=hop;el.steptitle.style.opacity=hop;el.steptitle.style.transform=`translateY(${24*(1-hop)}px)`;
+  [...el.prog.children].forEach((i,k)=>{const s=STEPS[k];i.firstChild.style.width=(done?100:clamp((t-s.a)/(s.b-s.a))*100)+'%'});
+  const capOn=t>=4.3&&t<DONE_B;
+  el.cap.style.opacity=capOn?EO(P(t,st,st+.45)):0;
+  el.cap.style.transform=`translateY(${20*(1-EO(P(t,st,st+.45)))}px)`;
+  const ph=(t>=4.1&&t<DONE_B+.4)?EO(P(t,4.1,4.8))*(1-EO(P(t,DONE_B-.2,DONE_B+.4))):0;
+  $('phone').style.opacity=ph;$('phone').style.transform=`translateY(${50*(1-EO(P(t,4.1,4.8)))}px)`;
+
+  // browser bar + URL highlight
+  const URL='unefemmedivine.com';
+  el.urltxt.textContent=t<4.8?'':(t<6.6?typed(URL,t,4.8,10):URL);
+  el.caret.style.display=(t>=4.5&&t<7&&Math.floor(t*2)%2==0)?'inline-block':'none';
+  const hl=t>=6.4&&t<9.6?1:0, hp=.5+.5*Math.sin(t*7);
+  el.urlring.style.opacity=hl*EO(P(t,6.4,6.8))*(.55+.45*hp);
+  el.urlring.style.transform=`scale(${1+.012*hp})`;
+  el.urlcall.style.opacity=hl*EO(P(t,6.6,7.1));
+  el.urlcall.style.transform=`translateY(${(1-EO(P(t,6.6,7.1)))*-10}px)`;
+  // when URL is typed it also pulses its text
+  el.url.style.boxShadow=hl?`0 0 0 ${3+3*hp}px rgba(201,169,122,.6)`:'none';
+
+  // HOME
+  show(el.v_home,t>=4.0?(t<10.6?1:1-E(P(t,10.6,11.2))):0);
+  el.v_home.style.filter=t<7.3?`brightness(${.15+.85*EO(P(t,6.8,7.6))})`:'none';
+  const glowIn=EO(P(t,7.4,8.2));
+  el.b_glow.style.opacity=glowIn;
+  el.b_glow.style.transform=`translateY(${20*(1-glowIn)}px) scale(${press(t,10.0)})`;
+  const gp=pulseAt(t,8.6,10.0);el.b_glow.style.boxShadow=`0 0 0 ${gp*14}px rgba(201,169,122,${.45*gp})`;
+
+  // PRODUCT
+  const pOn=E(P(t,10.5,11.2));
+  show(el.v_prod,t<30.2?pOn:0);
+  const scr=E(P(t,22.7,23.8)); const scrollY=-scr*330;
+  el.pimg.style.transform=`translateY(${scrollY}px)`;el.pbody.style.transform=`translateY(${scrollY}px)`;
+  const sel2=t>=24.3&&t<25.4;
+  el.tab1.classList.toggle('sel',!sel2);el.tab2.classList.toggle('sel',sel2);
+  el.box.style.background='#fff';
+  el.b_add.style.boxShadow=`0 0 0 ${pulseAt(t,25.6,27.0)*14}px rgba(201,169,122,.5)`;
+  el.b_add.style.transform=`scale(${press(t,26.4)})`;
+  const cc=t>=26.8?1:0;
+  el.cartn2.textContent=1;el.cartn2.style.display=cc?'flex':'none';
+  el.cartn2.style.transform=`scale(${t>=26.8&&t<27.3?1+.5*Math.sin(P(t,26.8,27.3)*Math.PI):1})`;
+  const ap=pulseAt(t,13.0,14.0);
+  el.acct.style.boxShadow=ap?`0 0 0 ${ap*8}px rgba(201,169,122,.55)`:'none';el.acct.style.borderRadius='50%';
+  // toast
+  el.toast.style.opacity=EO(P(t,20.7,21.2))*(1-EO(P(t,22.0,22.4)));
+  el.toast.style.transform=`translateY(${(1-EO(P(t,20.7,21.2)))*-20}px)`;
+
+  // SIGN IN
+  const sIn=E(P(t,14.2,14.9)), sOut=1-E(P(t,19.9,20.5));
+  const so=Math.min(sIn,sOut);show(el.v_sign,so);
+  el.v_sign.style.transform=`translateX(${(1-sIn)*80}px)`;
+  const gpp=pulseAt(t,16.3,19.1);
+  el.b_google.style.boxShadow=`0 0 0 ${gpp*10}px rgba(201,169,122,.55)`;el.b_google.style.borderColor=gpp?'#C9A97A':'#d6d6d6';
+  el.b_google.style.transform=`scale(${press(t,19.0)})`;
+  el.gtxt.textContent=t>=19.4?'✓ Connected':'Continue with Google';
+  el.signnote.style.opacity=EO(P(t,15.0,15.5))*(1-EO(P(t,19.3,19.7)));
+
+  // CART drawer
+  const cA=P(t,27.4,28.1),cB=1-P(t,30.0,30.5),cop=Math.min(cA,cB);
+  show(el.v_cart,cop>0?1:0);el.dim.style.opacity=EO(cop);el.drawer.style.transform=`translateY(${(1-EO(cop))*700}px)`;
+  el.b_co.style.boxShadow=`0 0 0 ${pulseAt(t,28.6,29.8)*12}px rgba(201,169,122,.55)`;
+  el.b_co.style.transform=`scale(${press(t,29.6)})`;
+  el.cartopt.textContent='One-Time Purchase';el.qty.textContent='1';
+  ['lineprice','subtot','o_line','o_tot'].forEach(i=>el[i].textContent=fmt(49.95));
+
+  // CHECKOUT 1
+  const c1in=E(P(t,30.3,30.9));
+  show(el.v_co1,c1in*(1-E(P(t,36.5,37.0))));
+  el.v_co1.style.transform=`translateX(${(1-c1in)*60}px)`;
+  [['t_email','f_email','amina@example.com',31.2,22],['t_fn','f_fn','Amina',32.2,14],['t_ln','f_ln','Jansen',32.7,14],
+   ['t_addr','f_addr','12 Rose Street',33.2,20],['t_pc','f_pc','1011 AB',33.95,14],['t_city','f_city','Amsterdam',34.4,16],['t_ph','f_ph','+31 6 1234 5678',35.0,20]
+  ].forEach(([a,b,s,at,c])=>{el[a].textContent=typed(s,t,at,c);el[b].classList.toggle('act',t>=at-.1&&t<at+s.length/c+.12)});
+  el.sc1.style.transform=`translateY(${-(E(P(t,33.0,33.6))*180+E(P(t,35.0,35.9))*280)}px)`;
+  el.shipm.style.boxShadow=`0 0 0 ${pulseAt(t,35.6,36.3)*10}px rgba(201,169,122,.4)`;
+  el.b_cont.style.boxShadow=`0 0 0 ${pulseAt(t,35.8,36.5)*12}px rgba(201,169,122,.5)`;
+  el.b_cont.style.transform=`scale(${press(t,36.2)})`;
+
+  // CHECKOUT 2
+  const c2in=E(P(t,36.4,37.0));
+  show(el.v_co2,c2in*(1-E(P(t,41.7,42.3))));
+  el.v_co2.style.transform=`translateX(${(1-c2in)*60}px)`;
+  [['t_card','f_card','4242 4242 4242 4242',37.2,20],['t_exp','f_exp','12 / 29',38.3,10],['t_cvc','f_cvc','123',38.8,8],['t_nm','f_nm','Amina Jansen',39.2,14]
+  ].forEach(([a,b,s,at,c])=>{el[a].textContent=typed(s,t,at,c);el[b].classList.toggle('act',t>=at-.1&&t<at+s.length/c+.12)});
+  el.b_pay.style.boxShadow=`0 0 0 ${pulseAt(t,40.0,41.6)*14}px rgba(201,169,122,.55)`;
+  el.b_pay.style.transform=`scale(${press(t,41.3)})`;
+
+  // CONFIRM
+  show(el.v_ok,E(P(t,41.8,42.5))*(1-E(P(t,49.8,50.4))));
+  el.tick.style.transform=`scale(${EO(P(t,42.2,42.8))})`;
+  [['tl1',43.4],['tl2',44.5],['tl3',45.6],['tl4',46.7]].forEach(([id,a])=>{const p=EO(P(t,a,a+.5));el[id].style.opacity=p;el[id].style.transform=`translateX(${40*(1-p)}px)`});
+
+  updateFinger(t);
+}
+
+let FP=null;
+function buildFinger(){
+  const vs=['v_home','v_prod','v_cart','v_co1','v_co2','v_sign'];
+  vs.forEach(v=>{el[v].style.visibility='visible';el[v].style.opacity=1});el.v_home.style.filter='none';
+  const sr=$('screen').getBoundingClientRect();
+  const ctr=id=>{const r=$(id).getBoundingClientRect();return [r.left-sr.left+r.width/2,r.top-sr.top+r.height/2]};
+  const p={};p.glow=ctr('b_glow');p.acct=ctr('acct');p.google=ctr('b_google');p.pay=ctr('b_pay');p.cont=ctr('b_cont');p.co=ctr('b_co');
+  el.pimg.style.transform='translateY(-330px)';el.pbody.style.transform='translateY(-330px)';
+  p.tab1=ctr('tab1');p.tab2=ctr('tab2');p.add=ctr('b_add');
+  el.pimg.style.transform='';el.pbody.style.transform='';
+  FP=p;
+}
+const TAPS=[10.0,14.0,19.1,24.4,25.5,26.5,29.7,36.3,41.4];
+function updateFinger(t){
+  if(!FP)return;const p=FP;
+  const K=[
+    [8.6,420,1180],[9.6,p.glow[0]+10,p.glow[1]+10],[10.0,p.glow[0],p.glow[1]],[10.9,p.glow[0]+40,p.glow[1]+300],
+    [12.8,500,900],[13.7,p.acct[0],p.acct[1]],[14.0,p.acct[0],p.acct[1]],[15.4,520,1000],[18.7,p.google[0]+40,p.google[1]],[19.1,p.google[0],p.google[1]],[20.0,560,900],
+    [22.8,520,1000],[24.0,p.tab2[0],p.tab2[1]],[24.4,p.tab2[0],p.tab2[1]],[25.4,p.tab1[0],p.tab1[1]],[25.5,p.tab1[0],p.tab1[1]],
+    [26.2,p.add[0]-60,p.add[1]],[26.5,p.add[0],p.add[1]],[28.2,600,700],[29.2,p.co[0]-100,p.co[1]],[29.7,p.co[0],p.co[1]],[30.6,560,700],
+    [35.8,p.cont[0]-80,p.cont[1]-40],[36.3,p.cont[0],p.cont[1]],[37.2,560,760],
+    [40.9,p.pay[0]-80,p.pay[1]],[41.4,p.pay[0],p.pay[1]],[42.2,560,1000]];
+  const vis=(t>=8.6&&t<11.2)||(t>=12.8&&t<14.6)||(t>=15.4&&t<20.2)||(t>=22.8&&t<30.2)||(t>=35.6&&t<36.8)||(t>=40.8&&t<42.0);
+  const at=tt=>{let x=K[0][1],y=K[0][2];for(let i=0;i<K.length-1;i++){if(tt>=K[i][0]&&tt<K[i+1][0]){const u=E(P(tt,K[i][0],K[i+1][0]));x=K[i][1]+(K[i+1][1]-K[i][1])*u;y=K[i][2]+(K[i+1][2]-K[i][2])*u}}
+    const L=K[K.length-1];if(tt>=L[0]){x=L[1];y=L[2]}return [x,y]};
+  const [x,y]=at(t);const f=el.finger;
+  let pr=0;TAPS.forEach(a=>{if(t>=a-.12&&t<a+.25)pr=Math.sin(P(t,a-.12,a+.25)*Math.PI)});
+  f.style.left=x+'px';f.style.top=y+'px';f.style.opacity=vis?1:0;f.style.transform=`scale(${1-.22*pr})`;
+  const R=el.ripples;R.innerHTML='';
+  TAPS.forEach(a=>{if(t>=a&&t<a+.7){const u=EO(P(t,a,a+.7));const pos=at(a);const d=document.createElement('div');d.className='ripple';
+    d.style.left=pos[0]+'px';d.style.top=pos[1]+'px';d.style.opacity=(1-u)*.9;d.style.transform=`scale(${.6+u*1.9})`;R.appendChild(d)}});
+}
+window.__ready=document.fonts.ready.then(()=>new Promise(r=>setTimeout(r,300))).then(()=>{buildFinger();window.render=render;render(0);return true});
+</script>
+</body></html>

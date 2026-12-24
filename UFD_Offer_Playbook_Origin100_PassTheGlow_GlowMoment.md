@@ -49,7 +49,7 @@ The full version, with both card designs, is in `UFD_Origin100_Offer_and_Card_De
 3. **She claims her page** with the QR or her code: name, WhatsApp, birthday month (optional), and whether her name goes on the wall.
 4. **Her printed card arrives** with two Glow Passes, in the parcel or by post in the first weeks of January.
 5. **She uses her perks.**
-6. **She comes back.** Her second order includes the glass bottle free. On day 25 she gets the refill message.
+6. **She comes back.** Her second order includes the glass bottle free. On day 25 she gets the refill message. **Optional:** a merch gift with her third order.
 7. **The 100 closes forever** when card 100 is claimed. Everyone after joins the Divine Circle.
 
 ### The perks
@@ -58,7 +58,7 @@ The full version, with both card designs, is in `UFD_Origin100_Offer_and_Card_De
 |---|---|
 | **Status** | Numbered card signed by La Divine · her name on the Origin wall (only if she says yes) · a founding letter from La Divine · "member since" date |
 | **Access** | 48-hour early access to the February launches · priority invitation to our private events: **at least 2 private events in 2027** · a vote on the next limited edition (the Origin Council) |
-| **Gifts** | Two Glow Passes (a friend gets free shipping on her first pouch) · **free glass bottle with her second order** (worth €9.99) · birthday note and a small gift or free shipping that month (optional) |
+| **Gifts** | Two Glow Passes (a friend gets free shipping on her first pouch) · **free glass bottle with her second order** (worth €9.99) · birthday note and a small gift or free shipping that month (optional) · **OPTIONAL: merch with her third order (Origin 100 only).** We add a small piece of UFD merch to her parcel; item and cost still to decide |
 | **Community** | The Origin 100 room in the WhatsApp community · behind the scenes of how Divine Elixir is made ("Produced in Slovakia (EU)") |
 
 ### Rules we keep
@@ -94,7 +94,7 @@ Pictures: `UFD_Origin100/cards/` (front, back and Glow Pass for each). Choose on
 | 10 | Announce the giveaway winner and open Origin 100 in the same post | You | 1 Jan |
 | 11 | Open the Origin 100 room in the WhatsApp community | Ghaula | 1 Jan |
 | 12 | Post the count every Monday ("37 of 100 claimed") | Cyprian | weekly |
-| 13 | Send printed cards as they arrive, and the glass bottle with every second order | You | from mid-Jan |
+| 13 | Send printed cards as they arrive, the glass bottle with every second order and, if we do it, the merch with every third | You | from mid-Jan |
 | 14 | Plan at least two private events for 2027 and set the dates | You and Ghaula | end of Jan |
 
 **Measure every Monday:** cards claimed, the share of sales with an Origin number, claim-page completion, and whether January reaches 30 sales.
@@ -281,5 +281,6 @@ We need an ambassador programme that builds credibility, not only sales. Our pla
 | 3 | Wholesale price and the partner's thank-you per order |
 | 4 | Per-sale reward for Voices and Ambassadors, and what a Voice needs to move up |
 | 5 | Whether the partner take-back (60-day swap) fits our margin |
+| 6 | Optional: whether to do the merch with the third order, which item, and the cost |
 
 **Agreed:** Origin 100 name and line · at least 2 private events in 2027 (no event names yet) · glass bottle free with the second order · Day-one Divines 001–017.

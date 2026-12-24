@@ -76,6 +76,8 @@ Two designs are ready to choose from, both on the brand colours and fonts and wi
 - **Design A · Plum Night, with QR:** plum front with the gold logo, ivory back with a QR to claim.
 - **Design B · Ivory Glow, no QR:** ivory front with the mauve logo, plum back with a short code to type.
 
+**Why the Glow Pass tears off:** it is a gift made to leave her hands, so she can give it to a friend as easily as handing over a ticket. The card stays with her, so her number and status never leave. Each pass has its own code, so we know which friend came from which woman and can give her credit.
+
 Pictures: `UFD_Origin100/cards/` (front, back and Glow Pass for each). Choose one, then give the printer the original vector logo from the brand book. The logo in these pictures is too small to print.
 
 ### Action steps

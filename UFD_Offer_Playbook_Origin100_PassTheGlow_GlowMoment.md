@@ -1,12 +1,16 @@
 # UFD Offer Playbook
-**Origin 100 · Pass the Glow (+ Divine Voices ambassadors) · Salon Glow Moment**
-*Refined from the three offer ideas. Built on the Master Plan 2027 and the Back to Origin storytelling plan. Written 24 Dec 2026.*
+**Origin 100 · Pass the Glow (and Divine Voices) · Salon Glow Moment**
+24 December 2026 · Internal
+
+These are not three alternatives. We run all three, and they feed each other. Read this top to bottom, then work through the action steps for each one.
+
+Related documents (all in the `UFD_Origin100` folder):
+- `UFD_Origin100_Offer_and_Card_Design.pdf`: Origin 100 step by step, the perks, and both card designs.
+- `UFD_Divine_Voices_Ground_Rules.pdf`: the four rules every ambassador and sharing customer follows.
 
 ---
 
 ## 0. How the three offers fit together
-
-They are not three alternatives. They are **one system with three doors**, and each door feeds the others.
 
 ```
                         ORIGIN 100  (status)
@@ -17,130 +21,100 @@ They are not three alternatives. They are **one system with three doors**, and e
              │ number          │ (referral)               │ for her Origin number
              │                 │                          │
      DIVINE VOICES  ───►  PASS THE GLOW  ◄───  SALON GLOW MOMENT
-   (ambassadors, credibility)   (referral engine)      (B2B partners, trust in person)
+   (ambassadors, credibility)   (referral engine)      (partners, trust in person)
 ```
 
-| Door | Who walks through | What it gives UFD |
+| Offer | Who walks through | What it gives us |
 |---|---|---|
-| **Origin 100** | the first 100 buyers | urgency *this month*, status, names, real reviews |
-| **Pass the Glow** | every customer, plus ambassadors at a higher level | second buyers at almost no cost |
+| **Origin 100** | the first 100 buyers | a reason to buy this month, status, names, real reviews |
+| **Pass the Glow** | every customer, and ambassadors at a higher level | second buyers at almost no cost |
 | **Salon Glow Moment** | salons, pilates studios, concept stores | in-person trust, trackable B2B-to-online sales |
 
-**One shared engine** keeps it simple: one claim page, one code per woman, one tracking sheet (section 4).
+One shared engine runs all three: one claim page, one code per woman, one tracking sheet (section 4).
 
-**Why this fits the Master Plan:** January needs 30 sales, March needs 100. Origin 100 gives a reason to buy now. Pass the Glow gives each buyer a reason to bring a second one. Salon Glow Moment is your priority-1 channel (Emotion Beauty sold 15 of 15).
+January needs 30 sales and March needs 100. Origin 100 gives the reason to buy now, Pass the Glow gets each buyer to bring a second one, and the Salon Glow Moment is our priority-1 channel (Emotion Beauty sold 15 of 15).
 
 ---
 
 ## 1. ORIGIN 100 (the founding-customer offer)
 
-### 1.1 A better name (pick one)
+The full version, with both card designs, is in `UFD_Origin100_Offer_and_Card_Design.pdf`. Here is the short version.
 
-| Name | Why | Watch out |
-|---|---|---|
-| **Origin 100** *(my pick)* | Ties straight to "Back to Origin". Short, countable, scarce, easy to say in a video. Members are "an Origin". | none |
-| Les Premières | "The first ones." French works for Morocco later and feels elegant. | English audience may not know it |
-| Divine Society | Status feel. | Less scarcity feeling |
-| La Source | "The source/spring." Poetic. | Doesn't show the number 100 |
-| The First Hundred | Plain and clear. | Less brand-specific |
+**Name:** Origin 100. **Line:** "The first hundred women who came back to their origin."
 
-**Recommended:** *Origin 100*, with the line **"The first hundred women who came back to their origin."** If you like French, the card can carry *"Les Premières"* as a small subtitle.
+### How it works, step by step
 
-### 1.2 The perks (final list)
+1. **She buys her pouch**, online or from a partner.
+2. **She gets her number straight away.** Her order confirmation includes her digital card, "No. 037 / 100".
+3. **She claims her page** with the QR or her code: name, WhatsApp, birthday month (optional), and whether her name goes on the wall.
+4. **Her printed card arrives** with two Glow Passes, in the parcel or by post in the first weeks of January.
+5. **She uses her perks.**
+6. **She comes back.** Her second order includes the glass bottle free. On day 25 she gets the refill message.
+7. **The 100 closes forever** when card 100 is claimed. Everyone after joins the Divine Circle.
 
-**A. Identity and status (costs almost nothing)**
-1. **Numbered card, No. __ / 100**, with her name, signed by **La Divine** (the character, so the founder's name stays out of customer materials as your rules require).
-2. **Her name on "The Origin 100" wall**, in the community and on a page of the website. **Opt-in only**, so we respect privacy.
-3. **A founding letter** from La Divine, short and warm: *"You were here before anyone knew."*
-4. **Member since** date on the card (the first order date).
+### The perks
 
-**B. Access (the real value)**
-5. **First access to February launches** (Divine Omega, Pure Collagen Jelly): a 48-hour early window before the public.
-6. **Priority invitation to every private UFD event**, up to venue capacity. *Concrete promise:* **at least two private gatherings in 2027** (see 1.5). "All events, forever" is a promise you can't afford to break, so we define it.
-7. **The Origin Council:** each member can vote on the next limited edition (a flavour, a bottle colour, a name). It costs nothing and members feel ownership.
+| Group | Perks |
+|---|---|
+| **Status** | Numbered card signed by La Divine · her name on the Origin wall (only if she says yes) · a founding letter from La Divine · "member since" date |
+| **Access** | 48-hour early access to the February launches · priority invitation to our private events: **at least 2 private events in 2027** · a vote on the next limited edition (the Origin Council) |
+| **Gifts** | Two Glow Passes (a friend gets free shipping on her first pouch) · **free glass bottle with her second order** (worth €9.99) · birthday note and a small gift or free shipping that month (optional) |
+| **Community** | The Origin 100 room in the WhatsApp community · behind the scenes of how Divine Elixir is made ("Produced in Slovakia (EU)") |
 
-**C. Small, real gifts (low cost)**
-8. **Two Glow Passes** (tear-off cards): each gives a friend free shipping on her first pouch. These are your referral engine (section 2).
-9. **Third-pouch gift:** the **glass bottle** (retail €9.99) in the parcel with her third order.
-10. **Birthday note** (optional field on the claim page) with a small gift or free shipping that month.
+### Rules we keep
 
-**D. Insider feel**
-11. **Origin 100 room** inside the WhatsApp community: a smaller, quieter space for her and the other 99.
-12. **Day-one behind the scenes:** a short voice note or photo from the production story (Slovakia, "Produced in Slovakia (EU)" only; the supplier's name stays out of view as your rules say).
+- It closes at 100. We never extend it.
+- **Day-one Divines:** numbers 001–017 go to the first 15 Emotion Beauty buyers and the 2 online buyers of 2 and 3 December, with their consent. They are real customers, so they also give us real reviews.
+- About 25 numbers are held for partner customers for the first 60 days, then released.
+- The card is signed **La Divine**, so no personal names appear on it.
+- One page of terms in plain language: how numbers are given, what a Glow Pass is, no cash value, what happens after a refund.
 
-### 1.3 How to make the card more valuable (card spec)
+### The card
 
-| Level | What | Cost note |
-|---|---|---|
-| **Good** | Plum card (#4A2632) on ivory (#F7F1EA), thin champagne-gold lines (#C2A178), logo, number printed | cheapest, digital print |
-| **Better** *(recommended)* | Soft-touch paper, gold foil for the logo and the number, her name added by hand or printed label | small extra per card, worth it at 100 pieces |
-| **Best** | Better + wax-seal sticker on a plum envelope with the letter inside | an unboxing moment she will film herself |
+Two designs are ready to choose from, both on the brand colours and fonts and with the logo from our storytelling plan:
 
-Card content:
-- **Front:** logo, *"Origin 100"*, *"No. 037 / 100"*, *"The first hundred women who came back to their origin."*
-- **Back:** her name, "Member since Dec 2026", a **QR code to her claim page**, her personal code, and one line: *"Beauty starts within."*
-- **Tear-off:** 2 Glow Passes.
+- **Design A · Plum Night, with QR:** plum front with the gold logo, ivory back with a QR to claim.
+- **Design B · Ivory Glow, no QR:** ivory front with the mauve logo, plum back with a short code to type.
 
-**Digital card first:** because it's Christmas week, send an **instant digital card (PDF or image with her number)** right after she orders, and let the **printed card arrive with the parcel or by post within the first weeks of January**. She gets her number immediately and nothing blocks the launch.
+Pictures: `UFD_Origin100/cards/` (front, back and Glow Pass for each). Choose one, then give the printer the original vector logo from the brand book. The logo in these pictures is too small to print.
 
-### 1.4 Rules that keep it honest (this protects trust)
+### Action steps
 
-- **It really closes at 100.** Never extend it. After 100, new customers join the **Divine Circle** with smaller perks. Scarcity that isn't real would hurt the "no dropshipping feel" you are trying to build.
-- **Day-one Divines (bonus):** give numbers **001–017** to the first **15 Emotion Beauty buyers** and the **2 online buyers of 2–3 December** (names via Saskia and Shopify, with their consent). It rewards the women who trusted you first, fills the wall with real people, and gives you **real customers with 30+ days of use for real reviews** (your rule: reviews only from real customers).
-- **Reserve ~25 numbers for partner customers** (section 3) for the first 60 days, then release the unused ones.
-- **No health claims** on the card, the page or the letter. The card sells belonging and access, not results.
-- **Short terms**, one page (period, how numbers are given, no cash value, what happens if she cancels or is refunded). Plain language.
-
-### 1.5 The private events (make the promise real)
-
-| Event | What | Where | When |
+| # | Step | Who | When |
 |---|---|---|---|
-| **Divine Morning** | Pilates class, then a glass of Divine Elixir and a conversation. Her skin, hair and "results" are never the topic; the feeling and the habit are. | A partner pilates studio (host provides the room) | **March** (the month your plan sets 100 sales) |
-| **Origin Evening** | A small salon evening: a guest talk on habits and wellbeing in general, tasting, cards. | An Emotion Beauty-type partner (Weert area) | **June** or around a launch |
-| **Sunday Sip** *(optional)* | A low-key living-room circle for 8–10 women, hosted by Ghaula or a member. | Netherlands, later Marbella/Estepona | any time, almost free |
+| 1 | Choose Design A or B and the finish | You | 25 Dec |
+| 2 | Write the one page of terms and the claim-page text | You | 27 Dec |
+| 3 | Order the cards (100 plus spares) and Glow Passes, proof first. If they can't arrive by mid-January, launch with the digital card only. | You | 27 Dec |
+| 4 | Build the claim page on our domain (plum and ivory, mobile test order) | Cyprian | 28 Dec |
+| 5 | Set up the tracking sheet and the email that sends her digital card straight after she orders | Cyprian | 30 Dec |
+| 6 | Add the Origin 100 line and the 30-day Glow Promise next to the buy button | Cyprian | 29 Dec |
+| 7 | Ask Fulfilment if they can add a numbered card and passes to each parcel, and the cost. If not, pack the first cards from Weert. | You | 28 Dec |
+| 8 | Get the Emotion Beauty buyers' names from Saskia (with consent) and send the Day-one Divine invitations | You | 31 Dec |
+| 9 | Teaser in the giveaway posts | You | 31 Dec |
+| 10 | Announce the giveaway winner and open Origin 100 in the same post | You | 1 Jan |
+| 11 | Open the Origin 100 room in the WhatsApp community | Ghaula | 1 Jan |
+| 12 | Post the count every Monday ("37 of 100 claimed") | Cyprian | weekly |
+| 13 | Send printed cards as they arrive, and the glass bottle with every second order | You | from mid-Jan |
+| 14 | Plan at least two private events for 2027 and set the dates | You and Ghaula | end of Jan |
 
-Event rules:
-- Capacity **15–25**; Origin 100 members get **48 hours priority booking**, then it opens to the Divine Circle.
-- **Cost guardrail (proposal):** keep each event around **€250 or less** with the venue hosted by the partner (confirm the number; it is not in your plan).
-- Film it. Real women, real faces, with consent, make the best Sunday "real customer" content.
-
-### 1.6 Action steps (who does what)
-
-| # | Step | Owner | When |
-|---|---|---|---|
-| 1 | Pick the name and the card level (Good / Better / Best) | Badr | 24–25 Dec |
-| 2 | Write the one-page terms and the claim-page text | Badr | by 27 Dec |
-| 3 | Build the **claim page** on the UFD domain (name, email, birthday month optional, WhatsApp opt-in, "show my name on the wall" tick). Brand it in plum and ivory. | Cyprian | by 28 Dec |
-| 4 | Create the **tracking sheet** (section 4) with columns for number, name, order, code, partner, credits | Cyprian | by 28 Dec |
-| 5 | Design the card (front, back, tear-off passes) in brand colours and fonts (Cardo Italic and Inter) | Badr | by 28 Dec |
-| 6 | Add an **Origin 100 badge** and the line to the product page, next to the button, plus the **Glow Promise** (30 days) | Cyprian | by 29 Dec |
-| 7 | Order the first run of cards (100 + a few spares). **Check printer turnaround, as Christmas week may delay.** If late, launch with the digital card. | Badr | 26–28 Dec |
-| 8 | Brief **Future Fulfillment**: can they insert a numbered card and a pass sheet in each parcel, and what do they charge? If not, Badr packs the first cards from Weert. | Badr | 28 Dec |
-| 9 | Set up a **Shopify order tag** or automated email that sends the digital card instantly | Cyprian | by 30 Dec |
-| 10 | Ask Saskia for the Emotion Beauty buyers (consent first) and send **Day-one Divine** invitations | Badr | 28–31 Dec |
-| 11 | Announce: teaser in the giveaway posts, then **open officially with the winner announcement on 1 January** | Badr | 31 Dec–1 Jan |
-| 12 | Make the Origin 100 room in WhatsApp and post the first "welcome" | Ghaula | 1 Jan |
-| 13 | Weekly count post: *"37 of 100 claimed"* | Cyprian | every Monday |
-| 14 | Plan and book the March Divine Morning | Badr + Ghaula | by 31 Jan |
-
-**What to measure:** cards claimed per week, share of January sales that come through Origin 100, claim-page completion, and whether it helps January hit **30 sales**.
+**Measure every Monday:** cards claimed, the share of sales with an Origin number, claim-page completion, and whether January reaches 30 sales.
 
 ---
 
-## 2. PASS THE GLOW (customer referral) + DIVINE VOICES (ambassadors)
+## 2. PASS THE GLOW (customer referral) and DIVINE VOICES (ambassadors)
 
-**Name idea:** *Pass the Glow* (it echoes "Get your Glow back!"). The friend's card is a **Glow Pass**. The ambassador programme is **Divine Voices**.
+Referral is called **Pass the Glow**. The friend's card is a **Glow Pass**. The ambassador programme is **Divine Voices**.
 
 ### 2.1 Pass the Glow: for every customer
 
-**What she gets**
-- A **personal link and code**, plus **two printed Glow Passes** if she is Origin 100.
-- A **ready-made WhatsApp message** and a **story template** she can post in two taps.
+**She gets**
+- A personal link and code, plus two printed Glow Passes if she is Origin 100.
+- A ready-made WhatsApp message and a story template she can post in two taps.
 - **€5 Divine credit** for each friend whose order ships (credit, not cash, only on her next pouch).
-- **Milestone:** her **5th friend is on us**: a **free pouch** (instead of the credit for that friend).
+- **Milestone:** her **5th friend is on us**, a free pouch instead of the credit for that friend.
 
-**What her friend gets**
-- **Free shipping on her first pouch**, a **welcome note** with her friend's name, access to the **Divine Circle**, and the **Glow Promise** (30 days).
+**Her friend gets**
+- Free shipping on her first pouch, a welcome note with her friend's name, access to the Divine Circle, and the Glow Promise (30 days).
 
 **Reward ladder**
 
@@ -148,123 +122,120 @@ Event rules:
 |---|---|---|
 | 1 | €5 credit | €5 |
 | 2 | another €5 credit | €10 total |
-| 3 | another €5 credit **and** the glass bottle | €15 + €9.99 |
+| 3 | another €5 credit and the glass bottle | €15 + €9.99 |
 | 4 | another €5 credit | €20 + bottle |
 | 5 | **free pouch** (instead of credit) | pouch + bottle |
 
-**Money check (placeholders until you confirm margin):** five friends bring roughly **€225 in sales**. Face value of the rewards is about **€65**, but credits are only used on pouches and a free pouch costs you production and shipping, not the €44.95 price. Because stock is already bought, treat this as acceptable, then **tune once you give me the margin per pouch**.
+Five friends bring roughly €225 in sales; the face value of the rewards is about €65, and a free pouch costs us production and shipping, not €44.95. These are placeholders until the margin per pouch is confirmed.
 
-**Anti-abuse (kept light):**
-- The friend must be a **new customer** (new email and address).
-- Credit is released **when the friend's order ships**, and cancelled if the order is cancelled **before** shipping.
-- Max **€25 credit per customer per month**; after that she is nudged toward the free-pouch milestone.
-- Credits expire after **6 months**, so they bring her back.
+**Light anti-abuse rules**
+- The friend must be a new customer (new email and address).
+- Credit is released when the friend's order ships, and cancelled if the order is cancelled before shipping.
+- Max €25 credit per customer per month; after that she is pointed to the free-pouch milestone.
+- Credits expire after 6 months, so they bring her back.
 
 **Make it effortless**
-- Start **manually** (reply to her order email with her code and the WhatsApp text). Move to a Shopify referral app once it works. This matches your "start simple" rule.
-- **Message idea for her to send:** *"Hey girl, I've been taking this all-in-one formula daily and I'd love for you to try it too. Here's free shipping on your first pouch: [link]"*
-- **Story template:** a plum and ivory frame with her glass and "Pass the Glow" in Cardo Italic.
-- **Rule:** no health or results claims in any of the text she shares.
+- Start manually: reply to her order email with her code and the WhatsApp text. Move to a Shopify referral app once it works.
+- Message she can send: *"Hey girl, I've been taking this all-in-one formula daily and I'd love for you to try it too. Here's free shipping on your first pouch: [link]"*
+- Story template: a plum and ivory frame with her glass and "Pass the Glow" in Cardo Italic.
+- The ground rules for what she can say are in `UFD_Divine_Voices_Ground_Rules.pdf`.
 
-### 2.2 Divine Voices: the ambassador programme (credibility)
+**Idea: Voice of the month**
+- Every month we feature one real customer or Divine Voice with a real quote, on the Sunday community post and in the real-reviews section of the website.
+- She is chosen by us from women who have used Divine Elixir for 30+ days and shared the story honestly.
+- It rewards the women who bring us credibility, gives us real-woman content, and makes sharing feel worth it for everyone else.
 
-**What I understood:** you want an incentivised referral programme for **ambassadors** that builds **credibility**, not only sales.
-**What your plan says:** Ghaula is the only long-term ambassador (paid per sale through her code **GOLDENCULTURE10**); other creators are one-off and paid only after the video is received; only Badr makes payments. So I kept that backbone and added **levels** and **credibility rules**. Whether to add more long-term ambassadors is **Badr's call**.
+### 2.2 Divine Voices: the ambassador programme
 
-**Three levels**
+We need an ambassador programme that builds credibility, not only sales. Our plan already says Ghaula is the only long-term ambassador (paid per sale through GOLDENCULTURE10), other creators are one-off and paid only after the video is received, and only you make payments. Divine Voices keeps all of that and adds levels.
 
-| Level | Who | What they do | What they get |
+| Level | Who | What she does | What she gets |
 |---|---|---|---|
-| **Divine Friend** | any customer | Pass the Glow (above) | credit, milestones |
-| **Divine Voice** | a **real customer** or micro-creator who has used the product for **30+ days** | one-off video or a monthly post in the story style | a **personal code** (e.g. NAME10) for her followers, a **per-sale reward**, free pouch each month while active, an **Origin number** if any remain |
-| **Divine Ambassador** | a Voice who proves herself (e.g. a set number of tracked sales and content that follows the rules) | long-term, like Ghaula | **higher reward**, a place at private events as a host or guest, **early product testing**, a **featured profile** on the website with a real quote |
+| **Divine Friend** | any customer | Pass the Glow | credit and milestones |
+| **Divine Voice** | a real customer or micro-creator with 30+ days of use | one-off video or a monthly post in the story style | personal code (e.g. NAME10) for her followers, a per-sale reward, a free pouch each month while she's active, an Origin number if any remain |
+| **Divine Ambassador** | a Voice who proves herself (set number of tracked sales, content that follows the rules) | long-term, like Ghaula | a higher reward, a seat at private events as host or guest, early product testing, a featured profile on the website with a real quote |
 
-> **Rates:** I don't know Ghaula's current reward or margin per pouch, so I am not inventing numbers. **Badr to set:** the per-sale reward for Voices and for Ambassadors, and the criteria to move up. Keep it **simple and the same structure as Ghaula's**, with payment **only after delivery of content and tracked sales**, made **only by Badr**.
+**Set the numbers:** the per-sale reward for Voices and for Ambassadors, and what a Voice needs to move up. Keep the same structure as Ghaula's, paid only after content is delivered and sales are tracked, and paid only by you. Whether we add more long-term ambassadors is your call.
 
-**Credibility rules (this is what makes it trusted, not just paid):**
-1. **Real users only.** A Voice must have bought and used the product for **30+ days** before she speaks about it. No faked experience.
-2. **Always label partnerships** clearly (#ad or "partner"), as the law requires in the EU.
-3. **Honest-experience brief:** she talks about her **moments and feelings** (her five minutes, her morning, her community), **never** health claims, **never** before/after, **never** "replaces fillers or botox".
-4. **No reward tied to a positive review.** Rewards are for sharing and sales, not for praise, so reviews stay genuine.
-5. **Ambassadors share the story, they don't replace it.** They appear next to Lina, La Divine and Vanity, never instead of them (your ground rule).
-6. **Spotlight real women.** A monthly **"Voice of the month"** with a real quote feeds your Sunday "real customer" post and the website's real-reviews section.
-7. **Professional credibility without medical claims:** pilates teachers, salon owners and studio hosts can be **Partner Voices** who talk about habits and experience, **not** about what the formula does to the body.
-
-**Content kit for every Voice:** the story template, three caption prompts, the fixed outro, a short "what we can and can't say" card, and her link/code.
+**More ways Divine Voices build credibility**
+- **Ambassadors share the story, they don't replace it.** They appear next to Lina, La Divine and Vanity, never instead of them.
+- **Professional voices.** Pilates teachers, salon owners and studio hosts can be Partner Voices who talk about habits and their own experience, not about what the formula does to the body.
+- **Content kit for every Voice:** the story template, three caption prompts, the fixed outro, the ground-rules page and her link and code.
 
 ### 2.3 Action steps
 
-| # | Step | Owner | When |
+| # | Step | Who | When |
 |---|---|---|---|
-| 1 | Confirm the **€5 credit**, the **5th-friend free pouch** and the **€25 monthly cap** | Badr | by 27 Dec |
-| 2 | Write the **WhatsApp message**, the story template and the one-page referral terms | Badr | by 28 Dec |
-| 3 | Create a **credit method** in Shopify (manual discount code or store credit) and the tracking columns | Cyprian | by 30 Dec |
-| 4 | Add a "**Pass the Glow**" line to the **order confirmation email** and the **Day-25 refill** message | Cyprian | by 30 Dec |
-| 5 | Print the **Glow Pass** tear-offs on the Origin 100 card (or as a separate card for non-members) | Badr | with card order |
-| 6 | Write the **Voice one-pager** (rules, reward, what we never say) and the **ambassador terms** | Badr | by 5 Jan |
-| 7 | Choose the **first 3–5 Voices** from real customers (start with Emotion Beauty buyers and women in Ghaula's community) | Ghaula | by 10 Jan |
-| 8 | Send each Voice her **code**, kit and brief; **pay only after content and sales are verified** | Ghaula briefs, **Badr pays** | from 10 Jan |
-| 9 | Weekly: count friends and Voice sales in the Monday report | Cyprian | every Monday |
-| 10 | After 30 days: review which Voices earn **Ambassador** level and decide | Badr | early Feb |
+| 1 | Confirm the €5 credit, the 5th-friend free pouch and the €25 monthly cap | You | 27 Dec |
+| 2 | Write the WhatsApp message, the story template and the one-page referral terms | You | 28 Dec |
+| 3 | Set up the credit method in Shopify (manual discount code or store credit) and the tracking columns | Cyprian | 30 Dec |
+| 4 | Add "Pass the Glow" to the order confirmation email and the day-25 refill message | Cyprian | 30 Dec |
+| 5 | Print the Glow Pass tear-offs on the Origin 100 card (or a separate card for non-members) | You | with the card order |
+| 6 | Write the Voice one-pager and the ambassador terms, and attach the ground rules | You | 5 Jan |
+| 7 | Choose the first 3–5 Voices from real customers (Emotion Beauty buyers and women in Ghaula's community) | Ghaula | 10 Jan |
+| 8 | Send each Voice her code, kit and brief. Pay only after content and sales are verified. | Ghaula briefs, you pay | from 10 Jan |
+| 9 | Pick the first Voice of the month | You | end of Jan |
+| 10 | Count friends and Voice sales in the Monday report | Cyprian | weekly |
+| 11 | After 30 days, review who earns Ambassador level and decide | You | early Feb |
 
-**What to measure:** friends referred per customer, % of customers who share, Voice sales per code, cost of rewards per €100 of referred sales, and the share of referred buyers who reorder.
+**Measure:** friends referred per customer, the share of customers who share, Voice sales per code, reward cost per €100 of referred sales, and how many referred buyers reorder.
 
 ---
 
 ## 3. SALON GLOW MOMENT (B2B offer that is also a customer offer)
 
-### 3.1 The offer for partners
+### 3.1 For partners
 
 | Perk | Detail |
 |---|---|
-| **Starter pack** | Display, flyers or cards, a few pouches, and a **Divine Corner** card with the plum and ivory look. Partners collect stock at the Weert office and report the number taken so it can be booked off (your current process). |
-| **Fixed wholesale price** | Your open decision. Recommendation: **one clear price with one volume step** (e.g. a better price from the second order), so it's easy to explain in one sentence. |
-| **Tasting-Sunday kit** | A pretty pitcher, small disposable cups and **ten "try a glass" cards**. A taste and a conversation convert better than an ad. |
-| **Partner's own code and card** | Every online order using the partner card is tracked to her, and she earns a **small thank-you per order** (placeholder; Badr to set). |
-| **"Divine Partner" status** | Window sticker or plaque, a profile on a **"Find a Divine" list** on the website (local discovery, extra trust), and a mention in the community. |
-| **First access for partners** | Early wholesale window for Divine Omega and Pure Collagen Jelly (February). |
-| **Low risk** *(optional)* | If a pouch isn't sold in **60 days**, swap it or take it back. It removes the biggest fear of stocking a new brand. Confirm it fits your margin first. |
-| **Event hosting** | Partners that host a **Divine Morning** or **Origin Evening** get exposure, the guest list for their own clients, and a **free tasting kit**. |
-| **Staff try-out** | After the first **6 pouches sold**, partner staff receive **a free pouch** to try, so they can speak about it honestly. |
+| **Starter pack** | Display, flyers or cards, a few pouches, and a Divine Corner card in plum and ivory. Partners collect stock in Weert and report the number taken so it can be booked off. |
+| **Fixed wholesale price** | Our open decision. One clear price with one volume step (a better price from the second order), easy to explain in one sentence. |
+| **Tasting-Sunday kit** | A pretty pitcher, small disposable cups and ten "try a glass" cards. A taste and a conversation convert better than an ad. |
+| **Partner card and code** | Every online order with her card is tracked to the partner, who earns a small thank-you per order. |
+| **"Divine Partner" status** | Window sticker or plaque, and a listing on a "Find a Divine" page on the website. |
+| **First access** | An early wholesale window for Divine Omega and Pure Collagen Jelly in February. |
+| **Low risk (optional)** | If a pouch isn't sold in 60 days, we swap it or take it back. Check it against margin first. |
+| **Private events** | Partners can host one of our private events: exposure, the guest list for their own clients, and a free tasting kit. |
+| **Staff try-out** | After the first 6 pouches sold, partner staff get a free pouch to try, so they can speak honestly. |
 
-### 3.2 The offer for her (the customer in the salon)
+### 3.2 For her
 
 | Perk | Detail |
 |---|---|
-| **A tasting glass** | She tries before she buys. |
-| **The partner card** | It carries the partner's name and a **claim code for her Origin number**. She can buy in the salon or order online with the card. |
-| **Origin 100 perks** | A number (from the reserved block), the card, the wall, first access, the events. |
-| **The Glow Promise** | 30 days, her money back with one email, same as online. |
-| **Two Glow Passes** | A friend of hers gets free shipping online. |
-| **Same story** | She sees Lina, La Divine and Vanity on the display, so the in-person moment matches what she sees on Instagram and TikTok. |
+| A tasting glass | She tries before she buys. |
+| The partner card | It carries the partner's name and a claim code for her Origin number. She can buy in the salon or online. |
+| Origin 100 perks | A number from the held block, the card, the wall, early access, the events. |
+| The Glow Promise | 30 days, her money back with one email, same as online. |
+| Two Glow Passes | A friend of hers gets free shipping online. |
+| The same story | Lina, La Divine and Vanity are on the display, so the salon matches what she sees on Instagram and TikTok. |
 
-### 3.3 Rules that keep it clean
+### 3.3 Rules
 
-- **Never say** what the formula does to skin, hair or hormones. The partner talks about the **all-in-one formula, halal, made in the EU, third-party tested, €1.50 a day, the community**.
-- **Produced in Slovakia (EU)**; no supplier name or logo; certificates behind a "View certificate" click.
-- **Keep it trackable:** every pouch leaving Weert gets booked, every card code goes in the sheet.
-- **No fake reviews;** partners may share real customer quotes only with consent.
+- Partners talk about the all-in-one formula, halal, made in the EU, third-party tested, €1.50 a day and the community. They do not describe what it does to skin, hair or hormones.
+- "Produced in Slovakia (EU)". No supplier name or logo. Certificates behind a "View certificate" click.
+- Everything is tracked: every pouch leaving Weert is booked and every card code goes on the sheet.
+- Partners share real customer quotes only with the customer's consent.
 
 ### 3.4 Action steps
 
-| # | Step | Owner | When |
+| # | Step | Who | When |
 |---|---|---|---|
-| 1 | **Fix the wholesale price and the starter pack contents** (the open decision in your plan) | Badr | by 28 Dec |
-| 2 | Write the **one-page partner sheet**: price, pack, how to collect stock, how the card and code work, what to say and not say | Badr | by 29 Dec |
-| 3 | Make the **partner card** (name, her claim code, the QR) and the **Divine Corner display card** | Badr | with card order |
-| 4 | Assemble **10 tasting kits** | Badr | by 30 Dec |
-| 5 | **Ask Saskia** who buys, what customers say, and what she'd change. Use this for the avatar and the content (your plan already asks for it). Offer her the new partner perks and the card block for her customers. | Badr | by 28 Dec |
-| 6 | **Marbella and Estepona rounds** with starter packs (already in your plan) | Badr | before 31 Dec |
-| 7 | Ghaula recruits **new partners** (pilates, salons, community) and invites **1 new partner for January** (plan target: 2 points of sale) | Ghaula | from 4 Jan |
-| 8 | Run the **first tasting Sunday** at Emotion Beauty and film it | Ghaula + Saskia | mid-Jan |
-| 9 | Weekly handover on Friday: new partners, stock taken, cards used | Ghaula | every Friday |
-| 10 | Count **active points of sale** and **online orders per partner card** in the Monday report | Cyprian | every Monday |
+| 1 | Fix the wholesale price and the starter-pack contents | You | 28 Dec |
+| 2 | Write the one-page partner sheet: price, pack, collecting stock, how the card and code work, what to say and not say | You | 29 Dec |
+| 3 | Make the partner card and the Divine Corner display card | You | with the card order |
+| 4 | Assemble 10 tasting kits | You | 30 Dec |
+| 5 | Ask Saskia who buys and what customers say, and offer her the new partner perks and a card block for her customers | You | 28 Dec |
+| 6 | Marbella and Estepona rounds with starter packs | You | before 31 Dec |
+| 7 | Recruit new partners (pilates, salons, community) and aim for 1 new partner in January | Ghaula | from 4 Jan |
+| 8 | Run the first tasting Sunday at Emotion Beauty and film it | Ghaula and Saskia | mid-Jan |
+| 9 | Friday handover: new partners, stock taken, cards used | Ghaula | weekly |
+| 10 | Report active points of sale and online orders per partner card | Cyprian | weekly |
 
-**What to measure:** active points of sale (plan: 2 → 6 in Q1), pouches sold per partner per month, online orders from partner cards, and partner reorders.
+**Measure:** active points of sale (2 → 6 in Q1), pouches sold per partner per month, online orders from partner cards, partner reorders.
 
 ---
 
-## 4. The shared engine (keeps it simple)
+## 4. The shared engine
 
 **One tracking sheet** (Cyprian owns it; Shopify stays the source of truth for sales):
 
@@ -276,14 +247,15 @@ Event rules:
 | Source | online / partner name / Voice code |
 | Personal code | for Pass the Glow |
 | Friends referred, credits earned, credits used | the referral ledger |
+| Second order date | triggers the glass bottle |
 | Day-25 refill sent / reordered? | retention |
 | Name on the wall? | opt-in |
 
-**One set of terms** (a single page in plain English): how numbers are given, what a Glow Pass is, how credits work, how long they last, no cash value, partners and Voices are paid only after verified sales.
+**One set of terms**, one page, plain English: how numbers are given, what a Glow Pass is, how credits work and when they expire, no cash value, and that partners and Voices are paid only after verified sales.
 
-**One claim page** on the UFD domain, branded plum and ivory, mobile-first (run one mobile test order after every change, as your plan says).
+**One claim page** on our domain, branded in plum and ivory, mobile-first, with a mobile test order after every change.
 
-**One story:** every video and post keeps the same three characters. Origin 100, Pass the Glow and the Salon card appear on the **end card**, not in the dialogue.
+**One story.** Every video and post keeps the same three characters. Origin 100, Pass the Glow and the partner card appear on the end card, not in the dialogue.
 
 ---
 
@@ -291,36 +263,23 @@ Event rules:
 
 | When | What |
 |---|---|
-| **24–31 Dec** | Choose name and card level, write terms, build claim page and sheet, design and order the cards, ask Saskia, send Day-one Divine invitations, finish the Marbella and Estepona rounds, add the Origin 100 badge and Glow Promise to the product page. |
-| **1 Jan** | Giveaway winner announced; **Origin 100 officially opens**; Origin 100 room starts. |
-| **Jan** | Digital cards sent instantly, printed cards follow. Pass the Glow live (manual). First 3–5 Divine Voices briefed. Weekly count post. First tasting Sunday. **Gate: 30 sales.** |
-| **Feb** | Early window for Origin 100 and partners on the new products. First Voice review: who becomes Ambassador. Move to a Shopify referral app if the manual way works. |
-| **March** | First **Divine Morning** event. Aim for the 100-sales threshold. Close Origin 100 when the 100th card is claimed. |
+| **24–31 Dec** | Choose the card and write the terms, build the claim page and sheet, order the cards, talk to Saskia, send the Day-one Divine invitations, finish the Marbella and Estepona rounds, add the Origin 100 line and Glow Promise to the product page. |
+| **1 Jan** | Giveaway winner announced and Origin 100 opens. The Origin 100 room starts. |
+| **January** | Digital cards sent instantly, printed cards follow. Pass the Glow live (manual). First 3–5 Divine Voices briefed. Weekly count post. First tasting Sunday. First Voice of the month. **Gate: 30 sales.** |
+| **February** | Early window on the new products for Origin 100 and partners. First review of who becomes an Ambassador. Move to a Shopify referral app if the manual way works. |
+| **March** | Aim for the 100-sales threshold. Close Origin 100 when card 100 is claimed. |
+| **2027** | At least 2 private events, with the dates set by the end of January. |
 
 ---
 
-## 6. Decisions I need from you
+## 6. Still open for you
 
-| # | Decision | My recommendation |
-|---|---|---|
-| 1 | Name | **Origin 100**, with *Les Premières* as a subtitle |
-| 2 | Card level | **Better** (gold foil, soft-touch) |
-| 3 | Referral reward | **€5 credit; 5th friend = free pouch**, capped at €25 credit a month |
-| 4 | Margin per pouch | Needed to lock the numbers above |
-| 5 | Wholesale price and partner reward | One clear price, one volume step, small per-order thank-you |
-| 6 | Voice and Ambassador rewards | Same structure as Ghaula's; paid only after content and tracked sales |
-| 7 | Event promise | **At least two private events in 2027**, capacity-limited, priority for Origin 100 |
-| 8 | Day-one Divines (numbers 001–017) | **Yes**, with consent; they also become real reviews |
-| 9 | Take-back for partners | **Yes** if margin allows (60-day swap) |
+| # | Decision |
+|---|---|
+| 1 | Card design: A (with QR) or B (without), and the finish (standard, gold foil, or foil plus wax seal) |
+| 2 | Margin per pouch, so we can lock the €5 credit, and the free fifth pouch |
+| 3 | Wholesale price and the partner's thank-you per order |
+| 4 | Per-sale reward for Voices and Ambassadors, and what a Voice needs to move up |
+| 5 | Whether the partner take-back (60-day swap) fits our margin |
 
-## 7. Guardrails (from your own rules)
-
-- No health or medical claims; no before/after; never "replaces fillers or botox".
-- Vanity attacks an idea, never people.
-- AI characters are characters, not customers; reviews only from real customers.
-- No lines about the viewer's looks in Meta ad text.
-- The founder's name stays out of customer materials: the card is signed **La Divine**.
-- Supplier name and logo stay out of view.
-- Giveaways and rewards are transparent (clear terms, real winners).
-- Ads never scale without Badr's approval; only Badr makes payments.
-- Use "all-in-one formula" and "the daily glass", not "ritual" or "all-in-one supplement".
+**Agreed:** Origin 100 name and line · at least 2 private events in 2027 (no event names yet) · glass bottle free with the second order · Day-one Divines 001–017.

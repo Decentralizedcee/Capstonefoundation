@@ -38,6 +38,8 @@ Women describe the tiredness in different ways, and it rarely travels alone. The
 
 Perimenopause is the stage before menopause, and menopause is reached when 12 months have passed without a period. One of the first signs of perimenopause is usually a change in your periods, which may come more often or less often and may be heavier or lighter. According to the NHS, perimenopause and menopause symptoms usually last 7 to 9 years, sometimes longer, and they can change over that time. Read the full list in the [NHS guide to menopause and perimenopause symptoms](https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/).
 
+**[IMAGE 1: Une Femme Divine homepage hero image (woman with mug by window). Insert it from images.md using your editor's image button, then delete this line.]**
+
 ## Why perimenopause can cause fatigue
 
 Perimenopause can cause fatigue mainly because hormonal change, broken sleep and the symptoms that interrupt sleep tend to arrive together. The NHS lists hormonal changes, including those around the menopause, as one cause of tiredness, and it lists sleep problems, night sweats and mood changes among the symptoms of perimenopause. Fatigue is rarely one thing. It is usually a few of these pulling at once.
@@ -72,6 +74,8 @@ Perimenopause and these conditions can overlap, which is one reason a blood test
 
 Regular sleep routines, regular exercise, a balanced diet and cooling your bedroom are the self-care steps the NHS suggests for perimenopause symptoms, and each one touches a cause of tiredness covered above. None of them is a cure, and they work best alongside advice from a doctor, particularly if the tiredness is affecting your daily life. The NHS lists these steps in its guide to [things you can do to help menopause and perimenopause symptoms](https://www.nhs.uk/conditions/menopause-and-perimenopause/things-you-can-do/).
 
+**[IMAGE 2: Une Femme Divine homepage hero image (woman with daisies). Insert it from images.md using your editor's image button, then delete this line.]**
+
 ### Protect your sleep
 
 The NHS advises trying to get plenty of rest and keeping to regular sleep routines. For night sweats it suggests lightweight clothing, a cool bedroom, a cool shower, a fan or a cold drink. It also suggests avoiding or reducing triggers such as spicy food, caffeine, hot drinks, smoking and alcohol, and keeping alcohol within the recommended limit because it may affect symptoms.
@@ -97,6 +101,8 @@ No powder replaces sleep, movement or a medical check, and none of the evidence 
 ## When to see a doctor about perimenopause and fatigue
 
 See a GP if you have been tired for a few weeks and are not sure why, if the tiredness affects your daily life, or if it comes with other symptoms such as weight loss, mood changes or gasping or snorting noises while you sleep. That is the NHS guidance on tiredness and fatigue. Booking sooner is reasonable if the tiredness is wearing you down.
+
+**[IMAGE 3: Owner-supplied photo 2. Insert it from images.md using your editor's image button, then delete this line.]**
 
 The NHS also advises contacting a GP about perimenopause if you want to know your options, if you have symptoms such as a fast heartbeat (palpitations), if you still have periods but are bleeding more than before, or if you have not had a period for 12 months and have any vaginal bleeding. Postmenopausal bleeding should always be checked, even if it happens once and is only a small amount.
 

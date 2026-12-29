@@ -4,7 +4,7 @@ PASS  Search title is 48 characters (aim for 30 to 60).
 PASS  Meta description is 148 characters (aim for 70 to 160).
 PASS  URL slug is clean.
 PASS  6 tag(s) (aim for 1 to 8).
-INFO  Post body has about 1989 words.
+INFO  Post body has about 2061 words.
 PASS  Target length was 2200 words (within 20 percent is fine).
 PASS  10 H2 section heading(s).
 PASS  Primary keyword "perimenopause and fatigue" in the first 100 words.
@@ -14,6 +14,7 @@ PASS  Primary keyword in the meta description.
 PASS  Primary keyword in the URL slug.
 PASS  3 real internal link(s) plus 0 placeholder(s) (aim for 3 to 5).
 PASS  4 external link(s) (aim for 2 to 3 reputable sources).
+INFO  3 image marker(s) to replace with uploaded images.
 PASS  6 FAQ question(s) (aim for 4 to 8).
 PASS  Answers look self-contained: no pronoun openings, no "see above" in the FAQ or in the first paragraph of each section.
 

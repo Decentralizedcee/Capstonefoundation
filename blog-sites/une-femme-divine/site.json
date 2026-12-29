@@ -1,0 +1,15 @@
+{
+  "slug": "une-femme-divine",
+  "name": "Une Femme Divine",
+  "url": "https://unefemmedivine.com",
+  "platform": "shopify",
+  "author": "",
+  "audience": "Women who feel they have lost their glow and energy (from the homepage). TODO(owner): confirm audience.",
+  "goal": "TODO(owner): not stated",
+  "humor_level": "none (assumed for a health topic, TODO(owner) to confirm)",
+  "image_source_default": "ask",
+  "connection": "unknown",
+  "image_rules": "No stock photos presented as customers. TODO(owner): provide own photos.",
+  "content_rules": "Health topic: no claim that any product treats, cures or prevents perimenopause or fatigue. Cite named sources. TODO(owner): add your own wording rules.",
+  "notes": "Profile partly pre-filled from the public homepage on 2026-12-29; the owner skipped the profile questions. Everything marked TODO is unconfirmed."
+}

@@ -1,0 +1,20 @@
+INFO  Brief: voice = Warm, plain, direct, reader-first (assumed: owner skipped the voice questions); content = write.
+INFO  6 buyer question(s) recorded. Each should have a specific, self-contained answer in a section or the FAQ.
+PASS  Search title is 48 characters (aim for 30 to 60).
+PASS  Meta description is 148 characters (aim for 70 to 160).
+PASS  URL slug is clean.
+PASS  6 tag(s) (aim for 1 to 8).
+INFO  Post body has about 1989 words.
+PASS  Target length was 2200 words (within 20 percent is fine).
+PASS  10 H2 section heading(s).
+PASS  Primary keyword "perimenopause and fatigue" in the first 100 words.
+PASS  Primary keyword in the title.
+PASS  Primary keyword in the search title.
+PASS  Primary keyword in the meta description.
+PASS  Primary keyword in the URL slug.
+PASS  3 real internal link(s) plus 0 placeholder(s) (aim for 3 to 5).
+PASS  4 external link(s) (aim for 2 to 3 reputable sources).
+PASS  6 FAQ question(s) (aim for 4 to 8).
+PASS  Answers look self-contained: no pronoun openings, no "see above" in the FAQ or in the first paragraph of each section.
+
+Summary: 15 passed, 0 warning(s), 0 failed

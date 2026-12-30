@@ -14,7 +14,7 @@ You are helping me set up an offer on the Shopify store for Une Femme Divine (un
 4. **No health claims.** Talk about her routine and how she feels, never about effects on the body. Say "all-in-one formula", not "ritual".
 5. **Every number we show is true.** Do not invent counts, urgency or reviews.
 6. **Say nothing about Marbella, event places or event dates.** The only event wording allowed is the perk line "Live events: access, with first choice for members".
-7. Do not send emails, change customers, or issue store credit for real. Prepare and show me first.
+7. Do not send any email, change customers, or issue store credit for real. In Klaviyo you may create **draft email templates only**: do not send, do not attach them to a live flow, do not switch on or edit the two existing live flows ("UFD - Thank you (recent buyers)" and "UFD - Free planner delivery"), and do not change any list. Prepare and show me first.
 8. Before any step that could affect live customers, stop and ask me.
 
 ## The offer in short
@@ -34,7 +34,7 @@ You are helping me set up an offer on the Shopify store for Une Femme Divine (un
 5. **Thank-you page:** an affirmation with a note. Show what she gets and her Pass the Glow code, and the line "Your place is reserved. Your card arrives within 24 hours." Leave the layout and card image as marked placeholders for my design.
 6. **Pass the Glow:** prepare one personal code per customer and the €5 store credit process, with the €25 monthly cap checked by hand at first. Prepare a tracking-sheet template with these columns: Circle number, name on the card, email, WhatsApp, order # and date, source, personal code, friends referred, credits earned, credits used, credit used this month, birthday month, name on the Founding list, card sent (date), day-20–25 email sent, reordered. Do not issue any credit yet.
 7. **Divine Circle as a subscription:** prepare a hidden plan, separate from the existing "Subscribe & Save 10%". Keep it switched off. It is switched on only when I confirm the member price. Tell me what you still need (billing rhythm, cancellation).
-8. **Email text, drafted but not sent:** the Pass the Glow text for the order confirmation, the digital welcome card text and placeholder for every new order, and the day-20–25 refill email with the Divine Circle invitation. Keep each short and warm, in La Divine's calm voice, with no health claims.
+8. **Email texts, as draft templates in Klaviyo (not sent):** use the Klaviyo connector to create three draft email templates: (a) the Pass the Glow text for the order confirmation, (b) the digital welcome card text with a clearly marked placeholder for my card image, for every new order, and (c) the day-20–25 refill email with the Divine Circle invitation. Keep each short and warm, in La Divine's calm voice, with no health claims. Templates only: no flow, no send. If the order confirmation is sent by Shopify and not by Klaviyo (you checked this in step 1), also give me the text ready to paste into Shopify's order confirmation notification, and tell me where it goes. If the connector cannot create a template, give me the text in the chat instead.
 
 ## How to work with me
 

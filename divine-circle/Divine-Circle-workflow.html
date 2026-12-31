@@ -41,6 +41,16 @@ th{background:#4a2632;color:#f7f1ea;font-weight:600}
 <tr><td>Friend's order cancelled before shipping</td><td>Do not issue the credit.</td><td>You</td></tr>
 <tr><td>6 months later</td><td>Credit expires. Check the expiry date when you issue it.</td><td>You</td></tr></table>
 
+<h2>2b · The routine to run each time (say "run the Circle check")</h2>
+<table><tr><th>Step</th><th>What happens</th><th>Who</th></tr>
+<tr><td>A · New members</td><td>Claude reads the new orders and lists everyone who ticked "Divine Circle" in the pop-up: name on the card, WhatsApp, birthday month, Founding list answer, order number and date. These become new rows in the sheet, numbered from 018 in order.</td><td>Claude</td></tr>
+<tr><td>B · Check numbers</td><td>You check the online names against the offline B2B buyers, then confirm the list.</td><td>You</td></tr>
+<tr><td>C · Personal codes</td><td>After you confirm, Claude creates one free-shipping code per member (for example GLOW-NAME-018), one use per customer, and puts it in the sheet. Claude asks before creating anything.</td><td>Claude, with your yes</td></tr>
+<tr><td>D · Codes used</td><td>Claude reads the orders that used a GLOW code and lists them: the code, so who referred her, the friend's order number, whether the friend is a new customer (no earlier orders), and whether the order has shipped.</td><td>Claude</td></tr>
+<tr><td>E · Credits due</td><td>For each friend order that has shipped, is a new customer and is within the €25 monthly cap, Claude lists "issue €5 to [referrer]". Cancelled orders are marked "no credit".</td><td>Claude</td></tr>
+<tr><td>F · Issue the credit</td><td>You issue each €5 by hand in Shopify (Customers, her name, Store credit, Edit, Credit, 5.00, expiry 6 months ahead, add the friend's order number in the note). Then tell Claude which ones you issued.</td><td>You</td></tr>
+<tr><td>G · Update the sheet</td><td>Claude produces the updated sheet with friends referred, credits earned, credits used and credit used this month, plus the new spots-left number to type on the site.</td><td>Claude</td></tr></table>
+
 <h2>3 · Where each task stands</h2>
 <table><tr><th>Task</th><th>Status</th></tr>
 <tr><td>Comparison, closing date, spots left (one editable place)</td><td><span class="tag t-done">Built · preview</span></td></tr>
